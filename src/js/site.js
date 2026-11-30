@@ -93,3 +93,24 @@
     if (entries[0].isIntersecting) { obs.disconnect(); tick(); }
   }).observe(code);
 })();
+
+// Formulario de contacto: arma el mensaje y lo abre en WhatsApp o en el correo (no se envía nada solo)
+(function () {
+  document.querySelectorAll('form.cform').forEach((form) => {
+    const cfg = JSON.parse(form.dataset.cfg);
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      const d = new FormData(form);
+      const lines = [cfg.intro, '', `${cfg.l_name}: ${d.get('name')}`];
+      if (d.get('business')) lines.push(`${cfg.l_business}: ${d.get('business')}`);
+      lines.push(`${cfg.l_type}: ${d.get('type')}`, `${cfg.l_budget}: ${d.get('budget')}`, '', `${cfg.l_msg}: ${d.get('msg')}`);
+      const text = lines.join('\n');
+      const via = ev.submitter && ev.submitter.value;
+      if (via === 'mail') {
+        location.href = `mailto:${cfg.email}?subject=${encodeURIComponent(cfg.subject)}&body=${encodeURIComponent(text)}`;
+      } else {
+        window.open(`https://wa.me/${cfg.wa}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      }
+    });
+  });
+})();

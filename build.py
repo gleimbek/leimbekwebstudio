@@ -4,7 +4,7 @@ Uso: python3 build.py"""
 import html, json, os, shutil
 from PIL import Image, ImageDraw, ImageFont
 
-from content import T, ROUTES, OWNERS, SITE, LINKEDIN, GITHUB, MULTIPAD, EMAIL, wa
+from content import T, ROUTES, OWNERS, SITE, LINKEDIN, GITHUB, MULTIPAD, EMAIL, WA as WA_NUMBER, wa
 import urllib.parse
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC, DIST = os.path.join(ROOT, 'src'), os.path.join(ROOT, 'dist')
@@ -60,6 +60,26 @@ def mailto(t):
 def mail_line(t):
     return f'<p class="mail-line">{e(t["mail_or"])} <a href="{e(mailto(t))}">{EMAIL}</a></p>'
 
+def contact_form(t):
+    f = t['form']
+    opts = lambda xs: ''.join(f'<option>{e(x)}</option>' for x in xs)
+    data = e(json.dumps({k: f[k] for k in ('intro', 'l_name', 'l_business', 'l_type', 'l_budget', 'l_msg')} | {'wa': WA_NUMBER, 'email': EMAIL, 'subject': t['mail_subject']}, ensure_ascii=False), quote=True)
+    return f'''<form class="cform" data-cfg="{data}">
+    <h3>{e(f['h'])}</h3>
+    <label>{e(f['name'])}<input name="name" autocomplete="name" required></label>
+    <label>{e(f['business'])}<input name="business" autocomplete="organization"></label>
+    <div class="cform-row">
+      <label>{e(f['type'])}<select name="type">{opts(f['types'])}</select></label>
+      <label>{e(f['budget'])}<select name="budget">{opts(f['budgets'])}</select></label>
+    </div>
+    <label>{e(f['msg'])}<textarea name="msg" rows="4" required placeholder="{e(f['msg_ph'])}"></textarea></label>
+    <div class="cform-btns">
+      <button class="btn btn-gold" type="submit" value="wa">{ICON['wa']}{e(f['send_wa'])}</button>
+      <button class="btn btn-ghost" type="submit" value="mail">{e(f['send_mail'])}</button>
+    </div>
+    <p class="cform-note">{e(f['note'])}</p>
+  </form>'''
+
 def share_close(t):
     sl = t['share_labels']
     share = ''.join(f'<a data-share="{k}" href="#" target="_blank" rel="noopener">{ICON[i]}{sl[k]}</a>' for k, i in [('whatsapp', 'wa'), ('facebook', 'fb'), ('linkedin', 'in'), ('x', 'x')])
@@ -70,15 +90,18 @@ def share_close(t):
   <div class="share-btns">{share}</div>
 </div></section>
 
-<section class="close"><div class="wrap"><div class="close-card">
-  <img class="close-logo" src="/img/logo.webp" alt="Leimbek Web Studio" width="640" height="533">
-  <h2>{e(t['close_h'])}</h2>
-  <p>{e(t['close_p'])}</p>
-  <div class="ctas">
-    {wa_btn(t['wa_quote'], t['close_cta'])}
-    <a class="btn btn-ghost" href="{R('about', t)}">{e(t['close_cta2'])}</a>
+<section class="close" id="contact"><div class="wrap"><div class="close-card">
+  <div class="close-text">
+    <img class="close-logo" src="/img/logo.webp" alt="Leimbek Web Studio" width="640" height="533">
+    <h2>{e(t['close_h'])}</h2>
+    <p>{e(t['close_p'])}</p>
+    <div class="ctas">
+      {wa_btn(t['wa_quote'], t['close_cta'])}
+      <a class="btn btn-ghost" href="{R('about', t)}">{e(t['close_cta2'])}</a>
+    </div>
+    {mail_line(t)}
   </div>
-  {mail_line(t)}
+  {contact_form(t)}
 </div></div></section>'''
 
 # ───────── Portada ─────────
