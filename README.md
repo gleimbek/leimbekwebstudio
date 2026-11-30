@@ -2,9 +2,11 @@
 
 Sitio de [leimbekwebstudio.com](https://leimbekwebstudio.com): inglés en la raíz y español en `/es/`.
 
+Páginas: portada, Services, Products, Projects, How we work, About us y FAQ, cada una en los dos idiomas (las direcciones están en `ROUTES`, en `content.py`).
+
 ## Cómo se publica
 
-1. Los textos de las dos versiones están en `build.py` (diccionario `C`). Los estilos, el script, las fuentes y las imágenes están en `src/`.
+1. Los textos de las dos versiones están en `content.py`; las personas de About us, en la lista `OWNERS` del mismo archivo. `build.py` arma las páginas. Los estilos, el script, las fuentes y las imágenes están en `src/`.
 2. Al fusionar cambios en `main`, el flujo `Publicar sitio` corre `python build.py` y deja la página lista en la rama `public`.
 3. Hostinger publica la rama `public` en `public_html`.
 
