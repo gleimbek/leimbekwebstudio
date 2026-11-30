@@ -481,6 +481,21 @@ AddType font/woff2 .woff2
 AddType image/webp .webp
 '''
 
+import hashlib, re
+_HASH = {}
+def stamp(html_text):
+    """Agrega ?v=<huella del archivo> a imágenes, estilos y scripts locales, para que el navegador
+    descargue la versión nueva apenas cambia un archivo (aunque conserve el mismo nombre)."""
+    def rep(m):
+        attr, path = m.group(1), m.group(2)
+        f = os.path.join(SRC, path.lstrip('/'))
+        if not os.path.isfile(f):
+            return m.group(0)
+        if f not in _HASH:
+            _HASH[f] = hashlib.md5(open(f, 'rb').read()).hexdigest()[:8]
+        return f'{attr}="{path}?v={_HASH[f]}"'
+    return re.sub(r'(src|href)="(/(?:img|css|js)/[^"?]+)(?:\?v=[^"]*)?"', rep, html_text)
+
 def main():
     for t in T.values():
         og_image(t)
@@ -490,7 +505,7 @@ def main():
         for key in ROUTES:
             out = os.path.join(DIST, ROUTES[key][t['lang']].strip('/'), 'index.html')
             os.makedirs(os.path.dirname(out), exist_ok=True)
-            open(out, 'w').write(page(t, key))
+            open(out, 'w').write(stamp(page(t, key)))
     open(os.path.join(DIST, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n')
     urls = ''
     for key in ROUTES:
