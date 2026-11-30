@@ -237,7 +237,9 @@ section { padding: 96px 0; }
 }
 /* Encabezado: sin el botón de WhatsApp en pantallas medianas, y menú desplegable antes de que algo se parta */
 .nav a, .brand small, .top .btn { white-space: nowrap; }
-@media (max-width: 1320px) { .top .btn { display: none; } }
+/* En pantallas medianas el botón de contacto queda visible, solo con el ícono */
+@media (max-width: 1320px) { .top .btn { font-size: 0; gap: 0; padding: 10px 12px; } .top .btn svg { width: 22px; height: 22px; } }
+@media (max-width: 860px) { .top .btn { display: none; } }
 @media (max-width: 1140px) {
   .nav { display: none; }
   .menu-btn { display: block; margin-left: 0; }
@@ -458,6 +460,45 @@ section { padding: 96px 0; }
   .timeline li { grid-template-columns: 48px 1fr; gap: 14px; }
   .tl-ic { width: 48px; height: 48px; } .tl-ic svg { width: 22px; height: 22px; }
   .tl-card { padding: 22px; }
+}
+
+/* ===== Portada: vitrina con proyectos reales ===== */
+.showcase { margin: 0; position: relative; aspect-ratio: 1 / .78; }
+.showcase .sc-back { position: absolute; right: 0; top: 0; width: 78%; opacity: .9; }
+.showcase .sc-front { position: absolute; left: 0; top: 30%; width: 80%; z-index: 2; }
+.showcase .sc-phone { right: 2%; bottom: 6%; width: 22%; z-index: 3; }
+.showcase figcaption { position: absolute; left: 0; right: 0; bottom: -34px; text-align: center; font-size: 15px; color: var(--mist); }
+
+/* Franja de confianza */
+.trust { background: var(--white); padding: 0; border-bottom: 1px solid var(--line); }
+.trust .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+.trust div { padding: 28px 22px; border-left: 1px solid var(--line); display: flex; flex-direction: column; gap: 4px; }
+.trust div:first-child { border-left: 0; padding-left: 0; }
+.trust b { font: 600 52px/1 var(--display); color: var(--crimson); }
+.trust span { color: var(--slate); font-weight: 600; font-size: 16px; }
+
+/* Tarjetas de servicio con imagen */
+.svc { padding: 0; overflow: hidden; }
+.svc-img { aspect-ratio: 16 / 8; overflow: hidden; border-bottom: 1px solid var(--line); background: var(--ink-2); }
+.svc-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .3s ease; }
+.svc:hover .svc-img img { transform: scale(1.03); }
+.svc-body { padding: 26px 28px 28px; display: flex; flex-direction: column; flex: 1; }
+.svc-ic { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: #fdecdc; color: var(--flame); margin-bottom: 14px; }
+.svc.main .svc-ic { background: rgba(255, 255, 255, .12); color: var(--gold); }
+.svc-ic svg { width: 22px; height: 22px; }
+.svc-foot { margin-top: auto; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.svc-foot .btn { margin: 0; }
+.svc-link { font-weight: 700; font-size: 15px; color: var(--crimson); }
+.svc.main .svc-link { color: var(--gold); }
+@media (max-width: 1020px) {
+  .trust .wrap { grid-template-columns: 1fr 1fr; }
+  .trust div:nth-child(3) { border-left: 0; padding-left: 0; }
+  .trust div:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .showcase { margin-bottom: 30px; }
+}
+@media (max-width: 560px) {
+  .trust b { font-size: 40px; }
+  .trust div { padding: 20px 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

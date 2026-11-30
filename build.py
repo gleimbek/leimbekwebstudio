@@ -32,16 +32,6 @@ e = html.escape
 PAGES = [k for k in ROUTES if k != 'home']
 NAV = list(ROUTES)  # el menú empieza con Home
 
-def studio_parts(h):
-    menu = '\n'.join(f'  <li>{n} <b>{p}</b></li>' for n, p in h['sv_menu'])
-    return [
-        f'<p class="tag">{h["sv_tag"]}</p>',
-        f'<h1>{h["sv_h"]}</h1>',
-        f'<p>{h["sv_p"]}</p>',
-        f'<ul class="menu">\n{menu}\n</ul>',
-        f'<a href="https://wa.me/...">{h["sv_btn"]}</a>',
-    ]
-
 def R(key, t):
     return ROUTES[key][t['lang']]
 
@@ -88,11 +78,14 @@ def body_home(t):
     h = t['home']
     gains = ''.join(f'<div class="gain"><span class="ic">{ICON[i]}</span><div><h3>{e(a)}</h3><p>{e(d)}</p></div></div>' for i, a, d in h['gains'])
     svcs = ''
+    icons = ['globe', 'chat', 'search', 'doc', 'tool']
     for n, s in enumerate(t['services']['items']):
         cls = ('main alt' if n == 1 else 'main') if s['main'] else ''
         btn = 'btn btn-gold btn-sm' if s['main'] else 'btn btn-ghost btn-sm'
-        svcs += (f'<article class="svc {cls}"><h3>{e(s["h"])}</h3><p>{e(s["d"])}</p>{ul(s["incl"][:4 if s["main"] else 3])}'
-                 f'<a class="{btn}" {ext(wa(s["msg"]))}>{ICON["wa"] if s["main"] else ""}{e(s["cta"])}</a></article>')
+        svcs += (f'<article class="svc {cls}"><div class="svc-img"><img src="/img/{s["img"]}" alt="" width="1200" height="750" loading="lazy"></div>'
+                 f'<div class="svc-body"><span class="svc-ic">{ICON[icons[n]]}</span><h3>{e(s["h"])}</h3><p>{e(s["d"])}</p>{ul(s["incl"][:3])}'
+                 f'<div class="svc-foot"><a class="{btn}" {ext(wa(s["msg"]))}>{ICON["wa"] if s["main"] else ""}{e(s["cta"])}</a>'
+                 f'<a class="svc-link" href="{R("services", t)}#{s["id"]}">{e(h["svc_link"])}</a></div></div></article>')
     prods = ''
     for p_ in t['products']['items']:
         btn = 'btn-gold' if p_['st'] == 'live' else 'btn-ghost'
@@ -106,9 +99,8 @@ def body_home(t):
         for n, c in enumerate(t['projects']['items']))
     steps = ''.join(f'<li><h3>{e(a)}</h3><p>{e(g)}</p></li>' for a, _, g in t['process']['steps'])
     faqs = flat_faq(t)
+    trust = ''.join(f'<div><b>{e(a)}</b><span>{e(c)}</span></div>' for a, c in h['trust'])
     o = OWNERS[0]
-    parts = e(json.dumps(studio_parts(h), ensure_ascii=False), quote=True)
-    sv_menu = ''.join(f'<div><span>{e(n)}</span><b>{e(p_)}</b></div>' for n, p_ in h['sv_menu'])
     return f'''
 <section class="hero"><div class="wrap">
   <div>
@@ -120,23 +112,15 @@ def body_home(t):
     </div>
     <p class="promise">{ICON['check']}<span>{e(h['promise'])}</span></p>
   </div>
-  <figure style="margin:0">
-    <div class="studio" aria-hidden="true">
-      <div class="studio-bar"><i></i><i></i><i></i><span>{h['studio_file']}</span></div>
-      <div class="studio-body">
-        <pre class="studio-code" data-parts="{parts}"></pre>
-        <div class="studio-view">
-          <p class="sv-tag">{e(h['sv_tag'])}</p>
-          <p class="sv-h">{e(h['sv_h'])}</p>
-          <p class="sv-p">{e(h['sv_p'])}</p>
-          <div class="sv-menu">{sv_menu}</div>
-          <span class="sv-btn">{ICON['wa']}{e(h['sv_btn'])}</span>
-        </div>
-      </div>
-    </div>
-    <figcaption class="studio-cap">{e(h['studio_cap'])}</figcaption>
+  <figure class="showcase">
+    <div class="sc-back">{browser('kon.webp', 'Kön Arquitectura', lazy=False)}</div>
+    <div class="sc-front">{browser('jc-sitio.webp', 'JC Events', lazy=False)}</div>
+    <div class="phone sc-phone"><img src="/img/guille-m.webp" alt="Guille Autos" width="390" height="844"></div>
+    <figcaption>{e(h['show_cap'])}</figcaption>
   </figure>
 </div></section>
+
+<section class="trust"><div class="wrap">{trust}</div></section>
 
 <section><div class="wrap">
   <div class="sec-head"><h2>{e(h['gains_h'])}</h2><p>{e(h['gains_p'])}</p></div>
