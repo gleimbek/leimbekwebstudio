@@ -370,7 +370,7 @@ def page(t, key):
     nav = ''.join(f'<a href="{R(k, t)}"{" aria-current=\"page\"" if k == key else ""}>{e(t["nav"][k])}</a>' for k in NAV)
     ld = jsonld(t, key)
     ld = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n' if ld else ''
-    brand = f'<a class="brand" href="{R("home", t)}"><img src="/img/logo-header.webp" alt="Leimbek Web Studio" width="216" height="180"></a>'
+    brand = f'<a class="brand" href="{R("home", t)}"><img src="/img/fenix.webp" alt="" width="206" height="200"><span><b>LEIMBEK</b><small>WEB STUDIO</small></span></a>'
     quote = wa(t['wa_quote'])
     foot_nav = ''.join(f'<li><a href="{R(k, t)}">{e(t["nav"][k])}</a></li>' for k in NAV)
     return f'''<!doctype html>
@@ -400,7 +400,7 @@ def page(t, key):
 <link rel="icon" href="/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="preload" href="/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/site.css?v=5">
+<link rel="stylesheet" href="/css/site.css?v=6">
 {ld}</head>
 <body class="pg-{key}">
 <a class="skip" href="#main">{e(t['skip'])}</a>
