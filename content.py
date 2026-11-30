@@ -7,6 +7,7 @@ WA = '17256001802'
 LINKEDIN = 'https://www.linkedin.com/in/gleimbek/'
 GITHUB = 'https://github.com/gleimbek'
 MULTIPAD = 'https://gleimbek.github.io/Multipad-site/'
+EMAIL = 'leimbekwebstudio@gmail.com'
 
 def wa(msg):
     return f'https://wa.me/{WA}?text=' + urllib.parse.quote(msg)
@@ -57,6 +58,7 @@ T['en'] = dict(
   foot_tag='Websites, booking systems and digital tools for businesses and schools.',
   foot_h0='Studio', foot_h1='Products', foot_h2='Contact', foot_city='Las Vegas, Nevada',
   rights='All rights reserved.', wa_float='Message on WhatsApp',
+  mail_or='Prefer email? Write to', mail_subject='Website proposal',
 
   home=dict(
     title='Leimbek Web Studio | Websites that bring you customers',
@@ -291,6 +293,7 @@ T['es'] = dict(
   foot_tag='Sitios web, sistemas de citas y herramientas digitales para negocios y escuelas.',
   foot_h0='Estudio', foot_h1='Productos', foot_h2='Contacto', foot_city='Las Vegas, Nevada',
   rights='Todos los derechos reservados.', wa_float='Escribir por WhatsApp',
+  mail_or='¿Prefieres correo? Escribe a', mail_subject='Propuesta de sitio web',
 
   home=dict(
     title='Leimbek Web Studio | Sitios web que traen clientes',

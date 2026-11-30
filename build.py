@@ -4,7 +4,8 @@ Uso: python3 build.py"""
 import html, json, os, shutil
 from PIL import Image, ImageDraw, ImageFont
 
-from content import T, ROUTES, OWNERS, SITE, LINKEDIN, GITHUB, MULTIPAD, wa
+from content import T, ROUTES, OWNERS, SITE, LINKEDIN, GITHUB, MULTIPAD, EMAIL, wa
+import urllib.parse
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC, DIST = os.path.join(ROOT, 'src'), os.path.join(ROOT, 'dist')
 FONT = '/usr/share/fonts/truetype/google-fonts/ofl/sourcesans3/SourceSans3[wght].ttf'
@@ -53,6 +54,12 @@ def flat_faq(t):
 def faq_html(qas):
     return '<div class="faq-list">' + ''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in qas) + '</div>'
 
+def mailto(t):
+    return f'mailto:{EMAIL}?subject=' + urllib.parse.quote(t['mail_subject'])
+
+def mail_line(t):
+    return f'<p class="mail-line">{e(t["mail_or"])} <a href="{e(mailto(t))}">{EMAIL}</a></p>'
+
 def share_close(t):
     sl = t['share_labels']
     share = ''.join(f'<a data-share="{k}" href="#" target="_blank" rel="noopener">{ICON[i]}{sl[k]}</a>' for k, i in [('whatsapp', 'wa'), ('facebook', 'fb'), ('linkedin', 'in'), ('x', 'x')])
@@ -71,6 +78,7 @@ def share_close(t):
     {wa_btn(t['wa_quote'], t['close_cta'])}
     <a class="btn btn-ghost" href="{R('about', t)}">{e(t['close_cta2'])}</a>
   </div>
+  {mail_line(t)}
 </div></div></section>'''
 
 # ───────── Portada ─────────
@@ -324,7 +332,7 @@ def body_faq(t):
     groups = ''.join(f'<div class="faq-group"><h2>{e(g)}</h2>{faq_html(qas)}</div>' for g, qas in pg['groups'])
     side = f'''<aside class="ask"><h3>{e(pg['side_h'])}</h3>
       <p class="bubble me">{e(pg['side_q'])}</p><p class="bubble them">{e(pg['side_a'])}</p>
-      {wa_btn(t['wa_quote'], pg['side_cta'])}</aside>'''
+      {wa_btn(t['wa_quote'], pg['side_cta'])}{mail_line(t)}</aside>'''
     return page_head(pg) + f'<section><div class="wrap faq-layout"><div>{groups}</div>{side}</div></section>'
 
 BODIES = dict(home=body_home, services=body_services, products=body_products, projects=body_projects,
@@ -337,7 +345,7 @@ def jsonld(t, key):
             'logo': f'{SITE}/img/icon-512.png', 'image': f'{SITE}/img/og-{t["lang"]}.png', 'description': t['home']['desc'],
             'founder': [{'@type': 'Person', 'name': o['name']} for o in OWNERS],
             'address': {'@type': 'PostalAddress', 'addressLocality': 'Las Vegas', 'addressRegion': 'NV', 'addressCountry': 'US'},
-            'areaServed': ['US', 'Latin America'], 'availableLanguage': ['en', 'es', 'pt'],
+            'email': EMAIL, 'areaServed': ['US', 'Latin America'], 'availableLanguage': ['en', 'es', 'pt'],
             'sameAs': [LINKEDIN, GITHUB],
         }
     if key == 'faq':
@@ -405,7 +413,7 @@ def page(t, key):
   <div><a href="{R('home', t)}"><img class="foot-logo" src="/img/logo.webp" alt="Leimbek Web Studio" width="640" height="533"></a><p>{e(t['foot_tag'])}</p></div>
   <div><h3>{e(t['foot_h0'])}</h3><ul>{foot_nav}</ul></div>
   <div><h3>{e(t['foot_h1'])}</h3><ul><li><a href="{MULTIPAD}" target="_blank" rel="noopener">Multipad</a></li><li><a href="{R('products', t)}">Passport to English</a></li></ul></div>
-  <div><h3>{e(t['foot_h2'])}</h3><ul><li><a href="{e(quote)}" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="{GITHUB}" target="_blank" rel="noopener">GitHub</a></li><li>{e(t['foot_city'])}</li></ul></div>
+  <div><h3>{e(t['foot_h2'])}</h3><ul><li><a href="{e(quote)}" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="{e(mailto(t))}">{EMAIL}</a></li><li><a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="{GITHUB}" target="_blank" rel="noopener">GitHub</a></li><li>{e(t['foot_city'])}</li></ul></div>
   <p class="legal">© 2026 Leimbek Web Studio. {e(t['rights'])}</p>
 </div></footer>
 
