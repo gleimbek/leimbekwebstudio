@@ -59,6 +59,12 @@ T['en'] = dict(
   foot_h0='Studio', foot_h1='Products', foot_h2='Contact', foot_city='Las Vegas, Nevada',
   rights='All rights reserved.', wa_float='Message on WhatsApp',
   mail_or='Prefer email? Write to', mail_subject='Website proposal',
+  form=dict(h='Tell us about your project', name='Your name', business='Business name (optional)', type='Type of project',
+            types=['Website for my business', 'Booking system', 'Online store', 'Tools for education', 'Support for my current site', 'Not sure yet'],
+            budget='Approximate budget', budgets=['Not sure yet', 'Under $500', '$500 to $1,500', '$1,500 to $3,000', 'More than $3,000'],
+            msg='What do you need?', msg_ph='What you sell, what you want people to do on the site, sites you like...',
+            send_wa='Send on WhatsApp', send_mail='Send by email', note='The message opens ready to send. Nothing is sent until you press send.',
+            intro='Hi, I would like a proposal.', l_name='Name', l_business='Business', l_type='Project', l_budget='Budget', l_msg='Details'),
 
   home=dict(
     title='Leimbek Web Studio | Websites that bring you customers',
@@ -73,7 +79,7 @@ T['en'] = dict(
     gains_h='What a good website changes',
     gains_p='A website is the employee who answers at 3 a.m., in two languages, and never takes a day off.',
     gains=[
-      ('search', 'People find you when they search for what you sell', 'Google and Maps show your business to people looking for exactly that, near you.'),
+      ('search', 'People find you when they search for what you sell', 'We prepare your site for Google and Maps, so people nearby who search for what you sell have a better chance of finding you.'),
       ('chat', 'They message you with one tap', 'Every page has a button to your WhatsApp with the message already written. Fewer doubts, more orders.'),
       ('phone', 'It looks good on a phone', 'Almost all your customers will see you on their phone. We design for them first.'),
       ('globe', "You speak every customer's language", 'English and Spanish on the same site, so you do not lose half your customers.'),
@@ -294,6 +300,12 @@ T['es'] = dict(
   foot_h0='Estudio', foot_h1='Productos', foot_h2='Contacto', foot_city='Las Vegas, Nevada',
   rights='Todos los derechos reservados.', wa_float='Escribir por WhatsApp',
   mail_or='¿Prefieres correo? Escribe a', mail_subject='Propuesta de sitio web',
+  form=dict(h='Cuéntanos tu proyecto', name='Tu nombre', business='Nombre del negocio (opcional)', type='Tipo de proyecto',
+            types=['Sitio web para mi negocio', 'Sistema de citas', 'Tienda en línea', 'Herramientas para educación', 'Soporte para mi sitio actual', 'Todavía no sé'],
+            budget='Presupuesto aproximado', budgets=['Todavía no sé', 'Menos de $500', 'De $500 a $1,500', 'De $1,500 a $3,000', 'Más de $3,000'],
+            msg='¿Qué necesitas?', msg_ph='Qué vendes, qué quieres que la gente haga en el sitio, sitios que te gustan...',
+            send_wa='Enviar por WhatsApp', send_mail='Enviar por correo', note='El mensaje se abre listo para enviar. No se manda nada hasta que tú lo envías.',
+            intro='Hola, quiero una propuesta.', l_name='Nombre', l_business='Negocio', l_type='Proyecto', l_budget='Presupuesto', l_msg='Detalles'),
 
   home=dict(
     title='Leimbek Web Studio | Sitios web que traen clientes',
@@ -308,7 +320,7 @@ T['es'] = dict(
     gains_h='Lo que cambia con un buen sitio',
     gains_p='Un sitio es el empleado que atiende a las 3 de la mañana, en dos idiomas, sin tomarse vacaciones.',
     gains=[
-      ('search', 'Te encuentran cuando buscan lo que vendes', 'Google y Maps muestran tu negocio a quien está buscando justo eso, cerca de ti.'),
+      ('search', 'Te encuentran cuando buscan lo que vendes', 'Preparamos tu sitio para Google y Maps, para que quien busca lo que vendes cerca de ti tenga más posibilidades de encontrarte.'),
       ('chat', 'Te escriben con un toque', 'Cada página lleva un botón a tu WhatsApp con el mensaje ya escrito. Menos dudas, más pedidos.'),
       ('phone', 'Se ve bien en el celular', 'Casi todos tus clientes te van a ver desde el teléfono. Diseñamos primero para ellos.'),
       ('globe', 'Hablas el idioma de cada cliente', 'Español e inglés en el mismo sitio, para no dejar ir a la mitad de tus clientes.'),
