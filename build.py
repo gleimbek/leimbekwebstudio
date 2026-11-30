@@ -303,7 +303,7 @@ def page(t):
 <link rel="icon" href="{pre}img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="{pre}img/apple-touch-icon.png">
 <link rel="preload" href="{pre}fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{pre}css/site.css?v=2">
+<link rel="stylesheet" href="{pre}css/site.css?v=3">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
