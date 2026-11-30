@@ -52,10 +52,10 @@ p { margin: 0 0 1em; }
 
 /* Encabezado */
 .top { position: sticky; top: 0; z-index: 30; background: rgba(15, 31, 61, .96); backdrop-filter: blur(10px); color: var(--white); border-bottom: 1px solid var(--ink-line); }
-.top .wrap { display: flex; align-items: center; gap: 24px; height: 92px; position: relative; }
+.top .wrap { display: flex; align-items: center; gap: 24px; height: 84px; position: relative; }
 /* Marca: misma familia de letra que el logo (mayúsculas clásicas en dorado) */
 .brand { display: flex; align-items: center; gap: 12px; color: var(--white); text-decoration: none; }
-.brand img { height: 78px; width: auto; }
+.brand img { height: 64px; width: auto; }
 .brand b { display: block; font: 700 24px/1 "Cinzel", Georgia, serif; letter-spacing: .04em;
   background: linear-gradient(180deg, #fbe7b0 0%, #e8b54a 55%, #b8861f 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .brand small { display: flex; align-items: center; gap: 6px; margin-top: 4px; font: 500 10.5px/1 "Cinzel", Georgia, serif; color: #e9d6a6; letter-spacing: .28em; }
@@ -365,7 +365,7 @@ section { padding: 96px 0; }
 .fan img:nth-child(3) { left: 13%; bottom: 0; z-index: 2; }
 
 /* Índice de servicios */
-.jump { background: var(--white); border-bottom: 1px solid var(--line); position: sticky; top: 92px; z-index: 20; }
+.jump { background: var(--white); border-bottom: 1px solid var(--line); position: sticky; top: 84px; z-index: 20; }
 .jump .wrap { display: flex; gap: 8px; overflow-x: auto; padding: 14px 0; scrollbar-width: none; }
 .jump a { white-space: nowrap; text-decoration: none; color: var(--ink); font-weight: 600; font-size: 15px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); }
 .jump a:hover { border-color: var(--gold); background: #fdf4e0; }
@@ -446,7 +446,8 @@ section { padding: 96px 0; }
 }
 @media (max-width: 860px) {
   .top .wrap { height: 72px; }
-  .brand img { height: 58px; }
+  .brand img { height: 50px; }
+  .brand b { font-size: 21px; }
   .jump { top: 72px; }
   .feature, .proj { padding: 64px 0; }
   .stats .wrap { grid-template-columns: 1fr; }
