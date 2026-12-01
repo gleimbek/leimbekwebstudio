@@ -218,7 +218,7 @@ def body_services(t):
     pg = t['services']
     its = pg['items']
     jump = ''.join(f'<a href="#{s["id"]}">{e(s["h"])}</a>' for s in its)
-    out = page_head(pg, fan(['jc-sitio.webp', 'devportal.webp', 'stackdrop.webp']))
+    out = page_head(pg, fan(['jc-sitio.webp', 'devportal.webp', 'noviq.webp']))
     out += f'<nav class="jump" aria-label="{e(pg["jump"])}"><div class="wrap">{jump}</div></nav>'
     for n, s in enumerate(its):
         out += f'''
