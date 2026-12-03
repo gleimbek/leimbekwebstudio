@@ -247,7 +247,7 @@ def prod_mark(p_):
 
 def body_products(t):
     pg = t['products']
-    out = page_head(pg, fan(['passport.webp', 'store.webp', 'multipad.webp']))
+    out = page_head(pg, fan(['holago.webp', 'passport.webp', 'multipad.webp']))
     for n, p_ in enumerate(pg['items']):
         btn = 'btn-gold' if p_['st'] == 'live' else 'btn-ghost'
         cap = f'<p class="cap">{e(pg["preview_label"])}</p>' if p_['preview'] else ''

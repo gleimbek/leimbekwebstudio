@@ -134,7 +134,7 @@ section { padding: 96px 0; }
 .svc.main .btn-ghost { color: var(--white); }
 
 /* Productos */
-.prods { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.prods { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .prod { background: var(--white); border-radius: var(--r-lg); border: 1px solid var(--line); display: flex; flex-direction: column; }
 .prod-top { padding: 26px 26px 0; display: flex; align-items: center; gap: 14px; }
 .prod-logo { width: 52px; height: 52px; border-radius: 12px; display: grid; place-items: center; color: var(--white); font: 700 19px/1 var(--body); flex: none; }
