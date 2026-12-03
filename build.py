@@ -435,7 +435,7 @@ def page(t, key):
 <footer class="foot"><div class="wrap">
   <div><a href="{R('home', t)}"><img class="foot-logo" src="/img/logo.webp" alt="Leimbek Web Studio" width="640" height="533"></a><p>{e(t['foot_tag'])}</p></div>
   <div><h3>{e(t['foot_h0'])}</h3><ul>{foot_nav}</ul></div>
-  <div><h3>{e(t['foot_h1'])}</h3><ul><li><a href="{MULTIPAD}" target="_blank" rel="noopener">Multipad</a></li><li><a href="{R('products', t)}">Passport to English</a></li></ul></div>
+  <div><h3>{e(t['foot_h1'])}</h3><ul><li><a href="https://holago.leimbekwebstudio.com/" target="_blank" rel="noopener">HolaGo</a></li><li><a href="https://english.leimbekwebstudio.com/" target="_blank" rel="noopener">Passport to English</a></li><li><a href="{MULTIPAD}" target="_blank" rel="noopener">Multipad</a></li><li><a href="https://shop.leimbekwebstudio.com/" target="_blank" rel="noopener">NOVIQ Shop</a></li></ul></div>
   <div><h3>{e(t['foot_h2'])}</h3><ul><li><a href="{e(quote)}" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="{e(mailto(t))}">{EMAIL}</a></li><li><a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="{GITHUB}" target="_blank" rel="noopener">GitHub</a></li><li>{e(t['foot_city'])}</li></ul></div>
   <p class="legal">© 2026 Leimbek Web Studio. {e(t['rights'])}</p>
 </div></footer>
