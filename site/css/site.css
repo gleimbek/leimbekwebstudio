@@ -525,7 +525,7 @@ main:has(.o-clogo) .feat>.tx>.row{order:5}
 }
 @media(max-width:640px){
 main:has(.o-clogo) .feat .tx .row{gap:8px!important;flex-wrap:wrap}
-main:has(.o-clogo) .feat .tx .row .o-btn{box-sizing:border-box;min-height:44px;padding:9px 16px;font-size:15px;line-height:1.2;gap:8px;width:auto}
-main:has(.o-clogo) .feat .tx .row .o-btn svg{width:18px;height:18px}
+.o-btn,.o-btn.o-btn-gold,.o-btn.o-btn-ghost{box-sizing:border-box!important;min-height:48px!important;padding:10px 20px!important;font-size:16px!important;line-height:1.25!important;gap:8px!important;width:auto}
+.o-btn svg{width:20px!important;height:20px!important}
 }
 .mpanel[hidden]{display:none}
