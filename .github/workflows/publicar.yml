@@ -1,4 +1,4 @@
-# Genera el sitio con build.py y deja el resultado en la rama "public".
+# Copia la carpeta site/ (el sitio ya generado) a la rama "public".
 # Hostinger publica esa rama en leimbekwebstudio.com.
 name: Publicar sitio
 
@@ -19,11 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: pip install pillow
-      - run: python build.py
+      - run: cp -a site dist
       - name: Subir dist a la rama public
         run: |
           cd dist

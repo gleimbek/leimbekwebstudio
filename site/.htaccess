@@ -1,0 +1,103 @@
+# Siempre por https y sin www
+RewriteEngine On
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://leimbekwebstudio.com%{REQUEST_URI} [L,R=301]
+
+ErrorDocument 404 /404.html
+DirectoryIndex index.html
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?]
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteCond %{THE_REQUEST} \s/es/index\.html[\s?]
+RewriteRule ^es/index\.html$ /es/ [R=301,L]
+RewriteCond %{THE_REQUEST} \s/services\.html[\s?]
+RewriteRule ^services\.html$ /services/ [R=301,L]
+RewriteRule ^services$ /services/ [R=301,L]
+RewriteRule ^services/$ /services.html [L]
+RewriteCond %{THE_REQUEST} \s/products\.html[\s?]
+RewriteRule ^products\.html$ /products/ [R=301,L]
+RewriteRule ^products$ /products/ [R=301,L]
+RewriteRule ^products/$ /products.html [L]
+RewriteCond %{THE_REQUEST} \s/projects\.html[\s?]
+RewriteRule ^projects\.html$ /projects/ [R=301,L]
+RewriteRule ^projects$ /projects/ [R=301,L]
+RewriteRule ^projects/$ /projects.html [L]
+RewriteCond %{THE_REQUEST} \s/how-we-work\.html[\s?]
+RewriteRule ^how-we-work\.html$ /how-we-work/ [R=301,L]
+RewriteRule ^how-we-work$ /how-we-work/ [R=301,L]
+RewriteRule ^how-we-work/$ /how-we-work.html [L]
+RewriteCond %{THE_REQUEST} \s/about\.html[\s?]
+RewriteRule ^about\.html$ /about/ [R=301,L]
+RewriteRule ^about$ /about/ [R=301,L]
+RewriteRule ^about/$ /about.html [L]
+RewriteCond %{THE_REQUEST} \s/faq\.html[\s?]
+RewriteRule ^faq\.html$ /faq/ [R=301,L]
+RewriteRule ^faq$ /faq/ [R=301,L]
+RewriteRule ^faq/$ /faq.html [L]
+RewriteCond %{THE_REQUEST} \s/privacy\.html[\s?]
+RewriteRule ^privacy\.html$ /privacy/ [R=301,L]
+RewriteRule ^privacy$ /privacy/ [R=301,L]
+RewriteRule ^privacy/$ /privacy.html [L]
+RewriteCond %{THE_REQUEST} \s/es/servicios\.html[\s?]
+RewriteRule ^es/servicios\.html$ /es/servicios/ [R=301,L]
+RewriteRule ^es/servicios$ /es/servicios/ [R=301,L]
+RewriteRule ^es/servicios/$ /es/servicios.html [L]
+RewriteCond %{THE_REQUEST} \s/es/productos\.html[\s?]
+RewriteRule ^es/productos\.html$ /es/productos/ [R=301,L]
+RewriteRule ^es/productos$ /es/productos/ [R=301,L]
+RewriteRule ^es/productos/$ /es/productos.html [L]
+RewriteCond %{THE_REQUEST} \s/es/proyectos\.html[\s?]
+RewriteRule ^es/proyectos\.html$ /es/proyectos/ [R=301,L]
+RewriteRule ^es/proyectos$ /es/proyectos/ [R=301,L]
+RewriteRule ^es/proyectos/$ /es/proyectos.html [L]
+RewriteCond %{THE_REQUEST} \s/es/como-trabajamos\.html[\s?]
+RewriteRule ^es/como-trabajamos\.html$ /es/como-trabajamos/ [R=301,L]
+RewriteRule ^es/como-trabajamos$ /es/como-trabajamos/ [R=301,L]
+RewriteRule ^es/como-trabajamos/$ /es/como-trabajamos.html [L]
+RewriteCond %{THE_REQUEST} \s/es/nosotros\.html[\s?]
+RewriteRule ^es/nosotros\.html$ /es/nosotros/ [R=301,L]
+RewriteRule ^es/nosotros$ /es/nosotros/ [R=301,L]
+RewriteRule ^es/nosotros/$ /es/nosotros.html [L]
+RewriteCond %{THE_REQUEST} \s/es/preguntas\.html[\s?]
+RewriteRule ^es/preguntas\.html$ /es/preguntas/ [R=301,L]
+RewriteRule ^es/preguntas$ /es/preguntas/ [R=301,L]
+RewriteRule ^es/preguntas/$ /es/preguntas.html [L]
+RewriteCond %{THE_REQUEST} \s/es/privacidad\.html[\s?]
+RewriteRule ^es/privacidad\.html$ /es/privacidad/ [R=301,L]
+RewriteRule ^es/privacidad$ /es/privacidad/ [R=301,L]
+RewriteRule ^es/privacidad/$ /es/privacidad.html [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), accelerometer=(), gyroscope=(), magnetometer=(), browsing-topics=()"
+Header always set X-Frame-Options "DENY"
+Header always set Cross-Origin-Opener-Policy "same-origin"
+Header always set Strict-Transport-Security "max-age=31536000"
+Header always set Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-nDfyO79P7BeiXZjuP4wlJFsFtZhvPAk9ag3AerCBII4='; style-src-attr 'unsafe-inline'; img-src 'self' data: https://shop.leimbekwebstudio.com; font-src 'self'; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+<FilesMatch "\.(webp|png|jpg|ico|woff2|mp4|webm|svg|css|js)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+<FilesMatch "\.(css|js)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+<FilesMatch "\.(html|xml|txt)$">
+Header set Cache-Control "public, max-age=300, must-revalidate"
+</FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+<FilesMatch "(?i)(\.(bak|old|orig|save|swp|py|zip|tar|gz|tgz|7z|rar|md|log|sql|env|sh|ini|yml|yaml|lock)|~)$">
+Require all denied
+</FilesMatch>
+<FilesMatch "^\.(?!well-known|htaccess)">
+Require all denied
+</FilesMatch>
