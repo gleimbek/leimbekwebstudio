@@ -555,7 +555,7 @@ def body_home():
 </div></section>'''
     if EXPORT:
         people = ''.join(
-            f'<article class="o-person{" rev" if n else ""}"><img src="{U(ph.replace(".webp","-home.webp"))}" alt="{e(nm)}" loading="lazy"><div class="t"><h3>{e(nm)}</h3><p class="r">{e(rl)}</p><p>{e(bio)}</p></div></article>'
+            f'<article class="o-person{" rev" if n else ""}"><img src="{U(ph.replace("-about.webp","-home.webp"))}" alt="{e(nm)}" loading="lazy"><div class="t"><h3>{e(nm)}</h3><p class="r">{e(rl)}</p><p>{e(bio)}</p></div></article>'
             for n, (ph, nm, rl, bio) in enumerate(TEAM[LANG]))
         about_sec = (f'<section class="sec o-who mist" id="about"><div class="o-wrap"><div class="o-sec-head"><h2>{e(h["about_h"])}</h2><p>{e(h["about_p"])}</p></div>'
                      f'<div class="o-team">{people}</div><p style="margin-top:32px;text-align:center"><a class="tl" href="{H("about")}">{e(h["about_more"])}<span aria-hidden="true"> ›</span></a></p></div></section>')
@@ -743,14 +743,14 @@ def body_process():
 
 TEAM = {
   'en': [
-    ('gustavo.webp', 'Gustavo Leimbek', 'Founder and web developer',
+    ('gustavo-about.webp', 'Gustavo Leimbek', 'Founder and web developer',
      'Gustavo worked 15 years in the editorial systems department of a newspaper in Mexico, the last 10 as its head. Since 2016 he gives remote IT support in the United States, and for more than three years he has built websites, booking systems and online stores. He holds an A.A.S. in Software & Web Development.'),
-    ('jesse.webp', 'Jesse Leimbek', 'Co-founder',
+    ('jesse-about.webp', 'Jesse Leimbek', 'Co-founder',
      'Jesse has a B.A. in Graphic Design from San José State University and has worked as a substitute teacher in Clark County elementary schools since 2019. He holds a 120-hour TESOL certificate and works in English and Spanish.')],
   'es': [
-    ('gustavo.webp', 'Gustavo Leimbek', 'Fundador y desarrollador web',
+    ('gustavo-about.webp', 'Gustavo Leimbek', 'Fundador y desarrollador web',
      'Gustavo trabajó 15 años en el departamento de sistemas editoriales de un periódico en México, los últimos 10 como jefe del área. Desde 2016 da soporte técnico remoto en Estados Unidos, y desde hace más de tres años programa sitios web, sistemas de citas y tiendas en línea. Tiene un A.A.S. en Software & Web Development.'),
-    ('jesse.webp', 'Jesse Leimbek', 'Cofundador',
+    ('jesse-about.webp', 'Jesse Leimbek', 'Cofundador',
      'Jesse tiene una licenciatura (B.A.) en Diseño Gráfico de San José State University y trabaja como profesor sustituto en escuelas primarias del condado de Clark desde 2019. Tiene un certificado TESOL de 120 horas y trabaja en inglés y español.')]}
 
 TEAM_FACTS = {

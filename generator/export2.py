@@ -26,7 +26,7 @@ def _ff(pre):
 OCSS = open('/home/claude/gen/orig.css').read()
 FONTCSS = {'en': _ff('/'), 'es': _ff('/')}
 
-MAXW = {'kon.webp': 840, 'jc-sitio.webp': 840, 'guille-m.webp': 170, 'fenix.webp': 132, 'jesse.webp': 640, 'gustavo.webp': 640, 'jesse-home.webp': 640, 'gustavo-home.webp': 640}
+MAXW = {'kon.webp': 840, 'jc-sitio.webp': 840, 'guille-m.webp': 170, 'fenix.webp': 132, 'jesse.webp': 640, 'gustavo.webp': 640, 'jesse-home.webp': 640, 'gustavo-home.webp': 640, 'gustavo-about.webp': 640, 'jesse-about.webp': 640}
 for _n in ('devportal-m','guille-m','holago-m','kon-m','noviq-m','passport-m'): MAXW[_n + '.webp'] = 170
 for _n in ('holago-curso','passport-cursos','noviq-inicio','devportal-cursos'): MAXW[_n + '.webp'] = 1120
 for _n in ('devportal','guille-autos','holago','jc-citas','multipad-aula','multipad','noviq-store','noviq','passport'): MAXW[_n + '.webp'] = 900
