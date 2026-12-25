@@ -555,7 +555,7 @@ def body_home():
 </div></section>'''
     if EXPORT:
         people = ''.join(
-            f'<article class="o-person{" rev" if n else ""}"><img src="{U(ph)}" alt="{e(nm)}" loading="lazy"><div class="t"><h3>{e(nm)}</h3><p class="r">{e(rl)}</p><p>{e(bio)}</p></div></article>'
+            f'<article class="o-person{" rev" if n else ""}"><img src="{U(ph.replace(".webp","-home.webp"))}" alt="{e(nm)}" loading="lazy"><div class="t"><h3>{e(nm)}</h3><p class="r">{e(rl)}</p><p>{e(bio)}</p></div></article>'
             for n, (ph, nm, rl, bio) in enumerate(TEAM[LANG]))
         about_sec = (f'<section class="sec o-who mist" id="about"><div class="o-wrap"><div class="o-sec-head"><h2>{e(h["about_h"])}</h2><p>{e(h["about_p"])}</p></div>'
                      f'<div class="o-team">{people}</div><p style="margin-top:32px;text-align:center"><a class="tl" href="{H("about")}">{e(h["about_more"])}<span aria-hidden="true"> ›</span></a></p></div></section>')
