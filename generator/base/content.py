@@ -6,7 +6,7 @@ SITE = 'https://leimbekwebstudio.com'
 WA = '17256001802'
 LINKEDIN = 'https://www.linkedin.com/in/gleimbek/'
 GITHUB = 'https://github.com/gleimbek'
-MULTIPAD = 'https://gleimbek.github.io/Multipad-site/'
+MULTIPAD = 'https://multipad.leimbekwebstudio.com/'
 EMAIL = 'leimbekwebstudio@gmail.com'
 
 def wa(msg):
@@ -159,7 +159,7 @@ T['en'] = dict(
                   'Installs on Windows, Mac and Linux, or opens in the browser', 'In English, Spanish, Portuguese and French'],
            cls=['Exercises with formatted instructions', 'Automatic tests that check each submission', "Tests generated from the teacher's own solution file",
                 "Side-by-side comparison of the student's code and the solution", 'Option to block pasting and keep a typing history'],
-           price='Free', price_note='No account needed', cta='Download free', href=MULTIPAD, ext=True),
+           price='Free', price_note='No account needed', cta='Download free', href=MULTIPAD + 'descargar.html', ext=True),
       dict(mark='HG', logo='holago-icon.png', img='holago.webp', cimg='', preview=False, color='#1668E3', name='HolaGo', st='live', st_label='Available',
            d='A complete Spanish course, from zero to advanced, with help in English, Korean, Chinese and Japanese. Spanish starts here!',
            feats=['50 units in 5 levels, from A1 to C1', 'Vocabulary with pictures and audio, grammar, a real conversation and 10 exercises per unit',
@@ -415,7 +415,7 @@ T['es'] = dict(
                   'Se instala en Windows, Mac y Linux, o se abre en el navegador', 'En español, inglés, portugués y francés'],
            cls=['Ejercicios con instrucciones con formato', 'Pruebas automáticas que revisan cada entrega', 'Pruebas generadas a partir del archivo con la solución del docente',
                 'Comparación lado a lado del código del alumno y la solución', 'Opción de bloquear el pegado y guardar el historial de escritura'],
-           price='Gratis', price_note='Sin crear cuenta', cta='Descargar gratis', href=MULTIPAD, ext=True),
+           price='Gratis', price_note='Sin crear cuenta', cta='Descargar gratis', href=MULTIPAD + 'descargar.html', ext=True),
       dict(mark='HG', logo='holago-icon.png', img='holago.webp', cimg='', preview=False, color='#1668E3', name='HolaGo', st='live', st_label='Disponible',
            d='Un curso completo de español, de cero a avanzado, con ayuda en inglés, coreano, chino y japonés. Spanish starts here!',
            feats=['50 unidades en 5 niveles, de A1 a C1', 'Vocabulario con imágenes y audio, gramática, una conversación real y 10 ejercicios por unidad',
