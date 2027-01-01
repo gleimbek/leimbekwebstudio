@@ -58,13 +58,13 @@ BLOB = {
  'fenix': 'f7b869e78114ab6f5031527c42720f6e', 'jc-citas': '904cd76105b7332314b1c52df9a339c6',
  'jc-sitio': 'bf93cea1460644ca58c67b60a976dc01', 'guille-autos': 'b98de0b04a83c497e59404a082d9cc29',
  'kon': '0cda2624f53c06a6b5239acdaf6ea2ed', 'holago': '61674615a2419d913c0e8935dce3b9ad',
- 'passport': '6a7b4b1c1b6b2f01438d9d87ec62d76b', 'noviq': '142d86997fc3fb462599247152141eb8',
+ 'passport': '6a7b4b1c1b6b2f01438d9d87ec62d76b', 'leimbek-shop': '142d86997fc3fb462599247152141eb8',
  'multipad': 'ebb6a71caf18940d869a5d93c2a4031b', 'gustavo': '0e23658375f0c9adb59ad4fc38c62358',
- 'devportal': '6928a851228963209c794f25b8b286b3', 'noviq-store': 'c9f9c7a80e34c4f294599d41da242c52',
+ 'devportal': '6928a851228963209c794f25b8b286b3', 'leimbek-shop-store': 'c9f9c7a80e34c4f294599d41da242c52',
  'multipad-aula': 'fd24176cde9e3094d6c11a504920e356', 'holago-icon': '79106b0ca39b7bea6fcf97b67c2ff2c8',
- 'noviq-icon': '792c6e26b0b076349686347036204068', 'multipad-mark': '2b6f29749a12d09fe157fd46d8c5b6ca',
+ 'leimbek-shop-icon': '792c6e26b0b076349686347036204068', 'multipad-mark': '2b6f29749a12d09fe157fd46d8c5b6ca',
  'kon-m': '46bb84a0e9c51aa4a053ec61a0a664a9', 'guille-m': '8009fd79c5c01d6297aa5456b4cf1a60',
- 'noviq-m': '3f89cb6db2ba1ae7256a5a63ebc85760', 'devportal-m': 'f0e183544fb3a3d09cbe15864b4a490c',
+ 'leimbek-shop-m': '3f89cb6db2ba1ae7256a5a63ebc85760', 'devportal-m': 'f0e183544fb3a3d09cbe15864b4a490c',
  'holago-m': 'b5771f4375f39c9aeb0d092706d1b8c9', 'passport-m': '7ea5b61495954f7c898589e0393164af',
  'logo': '3128e096f665ddaa5ac47b57803ab2ee',
 }
@@ -264,7 +264,7 @@ def device(img, mimg, alt):
 WA_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg>'
 
 def header_orig(active):
-    shop = f'<a href="https://shop.leimbekwebstudio.com/" target="_blank" rel="noopener">{"Tienda NOVIQ" if LANG == "es" else "NOVIQ Shop"}</a>'
+    shop = f'<a href="https://shop.leimbekwebstudio.com/" target="_blank" rel="noopener">{"Leimbek Shop" if LANG == "es" else "Leimbek Shop"}</a>'
     items = [f'<a href="{H(k)}"{" aria-current=\"page\"" if k == active else ""}>{e(T["nav"][k])}</a>' for k in C.ROUTES]
     items.insert(1, shop)
     nav = mnav = ''.join(items)
@@ -390,7 +390,7 @@ def footer():
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:28px 32px">
 <div class="col o-fbrand" style="gap:14px">{brand}<p class="o-ftag">{e(T["foot_tag"])}</p></div>
 <nav class="col" aria-label="{e(X[LANG]["footnav"])}"><strong>{e(T["foot_h0"])}</strong>{nav}</nav>
-<div class="col"><strong>{e(T["foot_h1"])}</strong><a href="https://holago.leimbekwebstudio.com/">HolaGo</a><a href="https://english.leimbekwebstudio.com/">Passport to English</a><a href="{C.MULTIPAD}">Multipad</a><a href="https://shop.leimbekwebstudio.com/">NOVIQ Shop</a></div>
+<div class="col"><strong>{e(T["foot_h1"])}</strong><a href="https://holago.leimbekwebstudio.com/">HolaGo</a><a href="https://english.leimbekwebstudio.com/">Passport to English</a><a href="{C.MULTIPAD}">Multipad</a><a href="https://shop.leimbekwebstudio.com/">Leimbek Shop</a></div>
 <div class="col"><strong>{e(T["foot_h2"])}</strong><a href="{e(wa(T["wa_quote"]))}" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+17256001802">{X[LANG]["phone"]}</a><a href="mailto:{EMAIL}">{EMAIL}</a><a href="{C.GITHUB}">GitHub</a><span>{e(T["foot_city"])}</span></div>
 <div class="col"><strong>{e(X[LANG]["follow"])}</strong>{soc}</div>
 </div>
@@ -454,18 +454,18 @@ GOOGLE_NOTE = {
  'es': 'Preparamos tu sitio para Google y Maps, para que las personas cerca de ti que buscan lo que vendes tengan más posibilidades de encontrarte. No podemos prometer una posición concreta en los resultados.'}
 
 NQ = {
- 'en': dict(h='NOVIQ Shop', sub='The online store for digital products', p='Templates, ebooks, courses and digital tools to learn, work and create. You pay once and download right away.',
-            cta='Explore NOVIQ Shop', all='See all products', from_='From $1', shop='https://shop.leimbekwebstudio.com/',
-            items=[('Tools', 'NOVIQ AI Prompt Vault', '1,000 premium AI prompts for entrepreneurs and professionals', '$10', 'noviq-ai-prompt-vault', 'b3a3ff6c961459d0aeec0d95.jpg'),
+ 'en': dict(h='Leimbek Shop', sub='The online store for digital products', p='Templates, ebooks, courses and digital tools to learn, work and create. You pay once and download right away.',
+            cta='Explore Leimbek Shop', all='See all products', from_='From $1', shop='https://shop.leimbekwebstudio.com/',
+            items=[('Tools', 'Leimbek AI Prompt Vault', '1,000 premium AI prompts for entrepreneurs and professionals', '$10', 'leimbek-ai-prompt-vault', 'b5e1b44a8ca17890d7c748ed.jpg'),
                    ('Templates', 'Bakery Website Template', 'Bilingual EN/ES site, 5 pages', '$10', 'bakery-website-template', 'd9c4db5583045a4e45e64130.jpg'),
                    ('Tools', 'Dynamic Page Builder', 'An HTML, CSS and JS playground', 'Free', 'dynamic-page-builder', '6784a35f6c6ee0b2b3ea.webp'),
-                   ('Infographics', 'Lisbon in 3 days', 'An illustrated travel plan', '$1', 'lisbon-3-days', 'b2d5b0c62d31bf6ad270.webp')]),
- 'es': dict(h='NOVIQ Shop', sub='La tienda en línea de productos digitales', p='Plantillas, ebooks, cursos y herramientas digitales para aprender, trabajar y crear. Pagas una vez y descargas al instante.',
-            cta='Explora NOVIQ Shop', all='Ver todos los productos', from_='Desde $1', shop='https://shop.leimbekwebstudio.com/es/',
-            items=[('Herramientas', 'NOVIQ AI Prompt Vault', '1,000 prompts de IA para emprendedores y profesionales', '$10', 'noviq-ai-prompt-vault', 'b3a3ff6c961459d0aeec0d95.jpg'),
+                   ('Infographics', 'Lisbon in 3 days', 'An illustrated travel plan', '$1', 'lisbon-3-days', 'lisbon-3-days-leimbek-en.webp')]),
+ 'es': dict(h='Leimbek Shop', sub='La tienda en línea de productos digitales', p='Plantillas, ebooks, cursos y herramientas digitales para aprender, trabajar y crear. Pagas una vez y descargas al instante.',
+            cta='Explora Leimbek Shop', all='Ver todos los productos', from_='Desde $1', shop='https://shop.leimbekwebstudio.com/es/',
+            items=[('Herramientas', 'Leimbek AI Prompt Vault', '1,000 prompts de IA para emprendedores y profesionales', '$10', 'leimbek-ai-prompt-vault', '4c2fb549712c76854f9f4324.jpg'),
                    ('Plantillas', 'Bakery Website Template', 'Sitio bilingüe EN/ES, 5 páginas', '$10', 'bakery-website-template', 'd9c4db5583045a4e45e64130.jpg'),
                    ('Herramientas', 'Dynamic Page Builder', 'Un taller de HTML, CSS y JS', 'Gratis', 'dynamic-page-builder', '6784a35f6c6ee0b2b3ea.webp'),
-                   ('Infografías', 'Lisbon in 3 days', 'Un plan de viaje ilustrado', '$1', 'lisbon-3-days', 'b2d5b0c62d31bf6ad270.webp')]),
+                   ('Infografías', 'Lisbon in 3 days', 'Un plan de viaje ilustrado', '$1', 'lisbon-3-days', 'lisbon-3-days-leimbek-es.webp')]),
 }
 DEV = {
  'en': dict(name='DevPortal', st_label='Available', d='A web development course platform: HTML, CSS and JavaScript courses with interactive lessons and certification exams, in English and Spanish.',
@@ -473,17 +473,17 @@ DEV = {
  'es': dict(name='DevPortal', st_label='Disponible', d='Una plataforma de cursos de desarrollo web: HTML, CSS y JavaScript con lecciones interactivas y exámenes de certificación, en español e inglés.',
             price='$15 pago único', price_note='Descarga inmediata', cta='Ver DevPortal')}
 
-def noviq_section():
+def shop_section():
     n = NQ[LANG]
     cards = ''.join(
         f'<a class="o-nqc" href="https://shop.leimbekwebstudio.com/p/{slug}"><img src="https://shop.leimbekwebstudio.com/uploads/{img}" alt="" width="400" height="300" loading="lazy" referrerpolicy="no-referrer"><div class="b"><p class="k">{e(cat)}</p><h3>{e(nm)}</h3><p class="d">{e(d)}</p><p class="go">{e(SHOP_LINK[LANG][:-2])}<span aria-hidden="true"> ›</span></p></div></a>'
         for cat, nm, d, pr, slug, img in n['items'])
-    return (f'<section class="o-nq" id="noviq"><div class="o-wrap"><div class="o-nq-head"><div><h2>{e(n["h"])}</h2><p class="s">{e(n["sub"])}</p><p class="d">{e(n["p"])}</p></div>'
+    return (f'<section class="o-nq" id="leimbek-shop"><div class="o-wrap"><div class="o-nq-head"><div><h2>{e(n["h"])}</h2><p class="s">{e(n["sub"])}</p><p class="d">{e(n["p"])}</p></div>'
             f'<div class="o-nq-cta"><a class="o-btn o-btn-gold" href="{e(n["shop"])}" target="_blank" rel="noopener">{e(n["cta"])}</a></div></div>'
             f'<div class="o-nq-grid">{cards}</div>'
             f'<p class="o-nq-more"><a href="{e(n["shop"])}" target="_blank" rel="noopener">{e(n["all"])}<span aria-hidden="true"> ›</span></a></p></div></section>')
 
-SVCIMG = {'noviq.webp': 'noviq-inicio.webp', 'devportal.webp': 'devportal-cursos.webp'}
+SVCIMG = {'leimbek-shop.webp': 'leimbek-shop-inicio.webp', 'devportal.webp': 'devportal-cursos.webp'}
 PRODIMG = {'holago.webp': 'holago-curso.webp', 'passport.webp': 'passport-cursos.webp'}
 HOMEIMG = {'JC Events': 'jc-galeria', 'Guille Autos': 'guille-catalogo', 'Kön Arquitectura': 'kon-proyectos', 'HolaGo': 'holago-curso', 'DevPortal': 'devportal-cursos'}
 
@@ -505,7 +505,7 @@ def body_home():
         else:
             act = f'<div class="row" style="padding-top:6px;margin-top:auto">{wabtn(s["msg"], s["cta"], "p-navy" if s["main"] else "p-line")}{more_l}</div>'
         if EXPORT:
-            simg = ['guille-autos', 'jc-citas', 'noviq-store', 'holago', 'guille-autos'][n]
+            simg = ['guille-autos', 'jc-citas', 'leimbek-shop-store', 'holago', 'guille-autos'][n]
             pic = f'<img src="{U("devportal" if n == 4 else simg)}" alt="" width="900" height="562" loading="lazy">'
             svcs += (f'<article class="o-svc">{pic}<span class="i">{ic(icons[n], 28)}</span><h3>{e(s["h"])}</h3>'
                      f'<p class="d">{e(s["d"])}</p>{ul(s["incl"][:3])}{act}</article>')
@@ -519,11 +519,11 @@ def body_home():
     for p in T['products']['items']:
         if EXPORT and LANG == 'es' and p.get('cta') in ('Empezar la unidad 1 gratis', 'Empezar la prueba gratis'):
             p = {**p, 'cta': {'Empezar la unidad 1 gratis': 'Unidad 1 gratis', 'Empezar la prueba gratis': 'Prueba gratis'}[p['cta']]}
-        if EXPORT and p['name'] == 'NOVIQ Shop':
+        if EXPORT and p['name'] == 'Leimbek Shop':
             p = {**p, **DEV[LANG], 'logo': '', 'href': 'https://shop.leimbekwebstudio.com/p/devportal', 'devp': True}
         mark = (f'<img class="mk" src="{U(p["logo"])}" alt="">' if p['logo'] else f'<span class="mk" style="background:{p["color"]}" aria-hidden="true">{p["mark"]}</span>')
         if EXPORT and p.get('devp'):
-            mark = '<img class="mk" src="https://shop.leimbekwebstudio.com/uploads/1fae744efb548f5376a0.webp" alt="" referrerpolicy="no-referrer" style="background:#fff;object-fit:cover">'
+            mark = '<img class="mk" src="https://shop.leimbekwebstudio.com/uploads/b9c1f1c551339a0616cb13e7.jpg" alt="" referrerpolicy="no-referrer" style="background:#fff;object-fit:cover">'
         if EXPORT and p['name'] == 'Passport to English':
             mark = f'<img class="mk" src="{U("passport-icon")}" alt="" style="background:#fff;object-fit:contain;padding:3px">'
         act = (f'<div class="o-cardact" style="padding-top:6px"><a class="o-btn o-btn-gold" href="{e(p["href"])}">{e(p["cta"])}</a></div>') if EXPORT else f'<div>{pill(p["href"], p["cta"], "p-navy")}</div>'
@@ -589,7 +589,7 @@ def body_home():
 <section class="sec{" mist" if not EXPORT else ""}" id="services"><div class="w"><div class="hd"><h2 class="t2">{e(T["nav"]["services"])}</h2><p class="lede">{e(h["svc_p"])}</p></div>
 <div class="{"o-svcs" if EXPORT else "cards"}" style="{"" if EXPORT else "grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr))"}">{svcs}</div>{more(h["svc_more"], "services")}</div></section>
 
-{noviq_section() if EXPORT else ""}
+{shop_section() if EXPORT else ""}
 <section class="sec" id="products"><div class="w"><div class="hd"><h2 class="t2">{e(T["nav"]["products"])}</h2><p class="lede">{e(h["prod_p"])}</p></div>
 <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))">{prods}</div>{more(h["prod_more"], "products")}</div></section>
 
@@ -606,8 +606,8 @@ def body_home():
 '''
 
 SVC_ALT = {
- 'en': ['Website for Kön Arquitectura on a computer, with its phone version', 'Booking calendar with available times for a service', 'NOVIQ Shop product catalog', 'Course portal with lessons and exercises', 'Website we keep updated for a client'],
- 'es': ['Sitio de Kön Arquitectura en computadora, con su versión para celular', 'Calendario de citas con horarios disponibles para un servicio', 'Catálogo de productos de NOVIQ Shop', 'Portal de cursos con lecciones y ejercicios', 'Sitio que mantenemos actualizado para un cliente'],
+ 'en': ['Website for Kön Arquitectura on a computer, with its phone version', 'Booking calendar with available times for a service', 'Leimbek Shop product catalog', 'Course portal with lessons and exercises', 'Website we keep updated for a client'],
+ 'es': ['Sitio de Kön Arquitectura en computadora, con su versión para celular', 'Calendario de citas con horarios disponibles para un servicio', 'Catálogo de productos de Leimbek Shop', 'Portal de cursos con lecciones y ejercicios', 'Sitio que mantenemos actualizado para un cliente'],
 }
 def body_services_x():
     pg = T['services']
@@ -651,7 +651,7 @@ def body_services():
 
 def body_products():
     pg = T['products']
-    out = page_head(pg, device('noviq-inicio', '', '') if EXPORT else device('holago', 'holago-m', 'HolaGo'))
+    out = page_head(pg, device('leimbek-shop-inicio', '', '') if EXPORT else device('holago', 'holago-m', 'HolaGo'))
     for n, p in enumerate(pg['items']):
         mark = (f'<img class="mk" src="{U(p["logo"])}" alt="">' if p['logo'] else f'<span class="mk" style="background:{p["color"]}" aria-hidden="true">{p["mark"]}</span>')
         if EXPORT and p['name'] == 'Passport to English':
@@ -675,15 +675,15 @@ def body_products():
 MP_ANDROID = 'https://multipad.leimbekwebstudio.com/descargar.html'
 
 PRALT = {
- 'en': {'multipad.webp': 'Multipad code editor with several windows open', 'holago.webp': 'HolaGo Spanish course, course screen', 'passport.webp': 'Passport to English course, course screen', 'noviq-store.webp': 'NOVIQ Shop storefront', 'class': 'Multipad classroom mode'},
- 'es': {'multipad.webp': 'Editor de código Multipad con varias ventanas abiertas', 'holago.webp': 'Curso de español HolaGo, pantalla del curso', 'passport.webp': 'Curso Passport to English, pantalla del curso', 'noviq-store.webp': 'Tienda NOVIQ Shop', 'class': 'Modo aula de Multipad'},
+ 'en': {'multipad.webp': 'Multipad code editor with several windows open', 'holago.webp': 'HolaGo Spanish course, course screen', 'passport.webp': 'Passport to English course, course screen', 'leimbek-shop-store.webp': 'Leimbek Shop storefront', 'class': 'Multipad classroom mode'},
+ 'es': {'multipad.webp': 'Editor de código Multipad con varias ventanas abiertas', 'holago.webp': 'Curso de español HolaGo, pantalla del curso', 'passport.webp': 'Curso Passport to English, pantalla del curso', 'leimbek-shop-store.webp': 'Tienda Leimbek Shop', 'class': 'Modo aula de Multipad'},
 }
 PJALT = {
  'en': {'jc-citas.webp': 'Booking calendar of JC Events', 'jc-sitio.webp': 'JC Events website', 'guille-autos.webp': 'Guille Autos website, vehicle catalog', 'kon.webp': 'Kön Arquitectura website',
-        'devportal.webp': 'DevPortal course platform', 'holago.webp': 'HolaGo Spanish course', 'passport.webp': 'Passport to English course', 'noviq.webp': 'NOVIQ Shop storefront',
+        'devportal.webp': 'DevPortal course platform', 'holago.webp': 'HolaGo Spanish course', 'passport.webp': 'Passport to English course', 'leimbek-shop.webp': 'Leimbek Shop storefront',
         'multipad.webp': 'Multipad code editor', 'scriptgen.webp': 'ScriptGen AI script generator'},
  'es': {'jc-citas.webp': 'Calendario de citas de JC Events', 'jc-sitio.webp': 'Sitio web de JC Events', 'guille-autos.webp': 'Sitio web de Guille Autos, catálogo de vehículos', 'kon.webp': 'Sitio web de Kön Arquitectura',
-        'devportal.webp': 'Plataforma de cursos DevPortal', 'holago.webp': 'Curso de español HolaGo', 'passport.webp': 'Curso Passport to English', 'noviq.webp': 'Tienda NOVIQ Shop',
+        'devportal.webp': 'Plataforma de cursos DevPortal', 'holago.webp': 'Curso de español HolaGo', 'passport.webp': 'Curso Passport to English', 'leimbek-shop.webp': 'Tienda Leimbek Shop',
         'multipad.webp': 'Editor de código Multipad', 'scriptgen.webp': 'Generador de guiones ScriptGen AI'},
 }
 
@@ -692,7 +692,7 @@ def body_projects():
     its = pg['items']
     pst = pg['stats']
     if EXPORT:
-        its = sorted(its, key=lambda x: 0 if x['h'] == 'NOVIQ Shop' else 1)
+        its = sorted(its, key=lambda x: 0 if x['h'] == 'Leimbek Shop' else 1)
         its = its + [dict(img='scriptgen.webp', mimg='', kind=('Web app' if LANG == 'en' else 'App web'), h='ScriptGen AI', place=('Online' if LANG == 'en' else 'En línea'),
                d=('A script generator for short videos. You write the idea and it returns a script for TikTok, Reels or Shorts with a hook, structure, caption and tips.' if LANG == 'en' else
                   'Un generador de guiones para videos cortos. Escribes la idea y devuelve un guion para TikTok, Reels o Shorts con gancho, estructura, texto de descripción y consejos.'),
@@ -790,21 +790,21 @@ def body_faq():
     side = f'''<aside style="background:#0A1630;color:#fff;border-radius:32px;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:16px;align-self:start;position:sticky;top:84px" class="night">
 <h3 class="t3" style="font-size:28px">{e(pg["side_h"])}</h3><p class="bub me" style="color:#0E1B33">{e(pg["side_q"])}</p><p class="bub them" style="color:#0E1B33">{e(pg["side_a"])}</p>
 {gold_wa(T["wa_quote"], pg["side_cta"])}<p class="muted sm">{e(T["mail_or"])} <span style="color:#fff">{EMAIL}</span></p></aside>'''
-    return page_head(pg, mvis=device('noviq-store', '', '')) + f'<section class="sec" style="padding-top:0"><div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:48px 64px;align-items:start"><div>{groups}</div>{side}</div></section>'
+    return page_head(pg, mvis=device('leimbek-shop-store', '', '')) + f'<section class="sec" style="padding-top:0"><div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:48px 64px;align-items:start"><div>{groups}</div>{side}</div></section>'
 
 PRIV = {
  'en': dict(h1='Privacy policy', lede='What this website does with your information. It is short because the site collects very little.', secs=[
    ('What the contact form does', 'The form does not store or send anything by itself. When you press the WhatsApp or email button, your device opens WhatsApp or your email app with the details you typed. You decide whether to send them. Leimbek Web Studio only receives what you send.'),
    ('Cookies and analytics', 'This website does not set cookies and does not use analytics or advertising trackers. Fonts and most images load from this site. Product screenshots load from our store, shop.leimbekwebstudio.com. Our web host keeps standard server logs (IP address, browser and date).'),
    ('What we do with messages you send', 'We use your message to reply to you and to prepare a quote. We do not sell it or share it for advertising. WhatsApp (Meta) or your email provider will process the message under their own policies.'),
-   ('Payments', 'This site does not take payments. HolaGo, Passport to English and NOVIQ Shop take card payments through Stripe on their own sites, and each has its own terms.'),
+   ('Payments', 'This site does not take payments. HolaGo, Passport to English and Leimbek Shop take card payments through Stripe on their own sites, and each has its own terms.'),
    ('Links to other sites', 'Some links open WhatsApp, social networks and our other sites in a new tab. Those sites have their own privacy practices.'),
    ('Contact', 'To ask about or delete a message you sent us, write to ' + EMAIL + '.')]),
  'es': dict(h1='Política de privacidad', lede='Qué hace este sitio con tu información. Es corta porque el sitio recoge muy poco.', secs=[
    ('Qué hace el formulario de contacto', 'El formulario no guarda ni envía nada por sí solo. Al tocar el botón de WhatsApp o de correo, tu dispositivo abre WhatsApp o tu app de correo con los datos que escribiste. Tú decides si los envías. Leimbek Web Studio solo recibe lo que tú envías.'),
    ('Cookies y analítica', 'Este sitio no usa cookies, analítica ni rastreadores de publicidad. Las fuentes y la mayoría de las imágenes se cargan desde este sitio. Las capturas de productos se cargan desde nuestra tienda, shop.leimbekwebstudio.com. Nuestro hosting guarda registros estándar del servidor (dirección IP, navegador y fecha).'),
    ('Qué hacemos con los mensajes que envías', 'Usamos tu mensaje para responderte y preparar una cotización. No lo vendemos ni lo compartimos con fines de publicidad. WhatsApp (Meta) o tu proveedor de correo procesan el mensaje según sus propias políticas.'),
-   ('Pagos', 'Este sitio no cobra. HolaGo, Passport to English y NOVIQ Shop cobran con tarjeta mediante Stripe en sus propios sitios, y cada uno tiene sus propios términos.'),
+   ('Pagos', 'Este sitio no cobra. HolaGo, Passport to English y Leimbek Shop cobran con tarjeta mediante Stripe en sus propios sitios, y cada uno tiene sus propios términos.'),
    ('Enlaces a otros sitios', 'Algunos enlaces abren WhatsApp, redes sociales y nuestros otros sitios en una pestaña nueva. Esos sitios tienen sus propias prácticas de privacidad.'),
    ('Contacto', 'Para consultar o borrar un mensaje que nos enviaste, escribe a ' + EMAIL + '.')]),
 }

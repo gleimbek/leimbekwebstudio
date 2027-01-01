@@ -6,7 +6,7 @@ import gen
 OUTDIR = '/home/claude/export/site'
 SRC = '/home/claude/src/site/src/img/'
 XSRC = '/home/claude/export/extra/'
-EXT = {'jesse': 'jesse.webp', 'passport-icon': 'passport-icon.webp', 'logo': 'logo-full.jpg', 'holago-icon': 'holago-icon.webp', 'noviq-icon': 'noviq-icon.webp', 'multipad-mark': 'multipad-mark.svg', 'logo-anim-final': 'logo-anim-final.webp', 'logo-anim': 'logo-anim.mp4', 'logo-anim-webm': 'logo-anim.webm'}
+EXT = {'jesse': 'jesse.webp', 'passport-icon': 'passport-icon.webp', 'logo': 'logo-full.jpg', 'holago-icon': 'holago-icon.webp', 'leimbek-shop-icon': 'leimbek-shop-icon.webp', 'multipad-mark': 'multipad-mark.svg', 'logo-anim-final': 'logo-anim-final.webp', 'logo-anim': 'logo-anim.mp4', 'logo-anim-webm': 'logo-anim.webm'}
 
 FILES = {
  'en': {'home': 'index.html', 'services': 'services.html', 'products': 'products.html', 'projects': 'projects.html',
@@ -27,9 +27,9 @@ OCSS = open('/home/claude/gen/orig.css').read()
 FONTCSS = {'en': _ff('/'), 'es': _ff('/')}
 
 MAXW = {'kon.webp': 840, 'jc-sitio.webp': 840, 'guille-m.webp': 170, 'fenix.webp': 132, 'jesse.webp': 640, 'gustavo.webp': 640, 'jesse-home.webp': 640, 'gustavo-home.webp': 640, 'gustavo-about.webp': 640, 'jesse-about.webp': 640}
-for _n in ('devportal-m','guille-m','holago-m','kon-m','noviq-m','passport-m'): MAXW[_n + '.webp'] = 170
-for _n in ('holago-curso','passport-cursos','noviq-inicio','devportal-cursos'): MAXW[_n + '.webp'] = 1120
-for _n in ('devportal','guille-autos','holago','jc-citas','multipad-aula','multipad','noviq-store','noviq','passport'): MAXW[_n + '.webp'] = 900
+for _n in ('devportal-m','guille-m','holago-m','kon-m','leimbek-shop-m','passport-m'): MAXW[_n + '.webp'] = 170
+for _n in ('holago-curso','passport-cursos','leimbek-shop-inicio','devportal-cursos'): MAXW[_n + '.webp'] = 1120
+for _n in ('devportal','guille-autos','holago','jc-citas','multipad-aula','multipad','leimbek-shop-store','leimbek-shop','passport'): MAXW[_n + '.webp'] = 900
 cur = {'lang': 'en'}
 copied = set()
 def U(name):
@@ -107,8 +107,8 @@ PRIV_DESC = {'en': 'What this website does with your information: no cookies, no
 OGDESC = {'en': 'Websites, booking systems and online stores for small businesses and schools.', 'es': 'Sitios web, sistemas de citas y tiendas en línea para pequeños negocios y escuelas.'}
 
 DESC_OVR = {
- ('en', 'products'): 'Platforms we built and run: HolaGo Spanish course, Passport to English, the free Multipad code editor and the NOVIQ Shop digital store.',
- ('es', 'products'): 'Plataformas que creamos y operamos: curso de español HolaGo, Passport to English, el editor de código gratis Multipad y la tienda digital NOVIQ Shop.',
+ ('en', 'products'): 'Platforms we built and run: HolaGo Spanish course, Passport to English, the free Multipad code editor and the Leimbek Shop digital store.',
+ ('es', 'products'): 'Plataformas que creamos y operamos: curso de español HolaGo, Passport to English, el editor de código gratis Multipad y la tienda digital Leimbek Shop.',
  ('en', 'faq'): 'Prices, timelines, domains, hosting and support: answers to what businesses ask before ordering a website. Still unsure? Message us on WhatsApp.',
  ('es', 'faq'): 'Precios, tiempos, dominio, hosting y soporte: las respuestas a lo que preguntan los negocios antes de pedir un sitio. ¿Dudas? Escríbenos por WhatsApp.',
  ('en', 'about'): 'Leimbek Web Studio is a web design and development studio in Las Vegas, Nevada. Meet the team and how we work with businesses in English and Spanish.',
