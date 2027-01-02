@@ -45,29 +45,29 @@ Precios en dólares:
 - Familiar, hasta 4 cuentas: $19.99 al mes.
 - Equipo o empresa: $6 por persona al mes, mínimo 5. Incluye panel de progreso y factura.
 - Piloto para empresas: $180 una vez, 10 personas por 3 meses.
-- Organizaciones sin fines de lucro, escuelas e iglesias: desde 20 personas, $36 por persona al año; escribir a leimbekwebstudio@gmail.com.
+- Organizaciones sin fines de lucro, escuelas e iglesias: desde 20 personas, $36 por persona al año; escribir a contact@leimbekwebstudio.com.
 - Hay pago anual con ahorro de hasta 40 %, pases de 3 o 6 meses sin renovación, regalos de 1, 3, 6 o 12 meses y códigos para agencias.
-Prueba de 7 días sin tarjeta, una por persona. Se cancela desde Mi cuenta y se conserva el acceso hasta el fin del periodo pagado; los pagos ya hechos no se reembolsan, salvo error de cobro. Regalos, pases y rutas tienen reembolso en 7 días si no se han usado. Reglas completas: https://english.leimbekwebstudio.com/terms.html
+Prueba de 7 días sin tarjeta, una por persona; abre las dos primeras unidades del plan y el resto se abre con el primer pago. Se cancela desde Mi cuenta y se conserva el acceso hasta el fin del periodo pagado; los pagos ya hechos no se reembolsan, salvo error de cobro. Regalos, pases y rutas tienen reembolso en 7 días si no se han usado. Reglas completas: https://english.leimbekwebstudio.com/terms.html
 Sitio: https://english.leimbekwebstudio.com/ y precios: https://english.leimbekwebstudio.com/pricing.html
 
 ## PhotoEvent: invitaciones y álbum de fotos para eventos
 Para organizadores de eventos. El cliente del organizador elige entre 80 diseños (quinceañera, boda, baby shower, cumpleaños, bautizo, graduación, aniversario y evento de empresa) y manda la invitación por WhatsApp. Los invitados confirman asistencia y suben fotos y videos con un código QR, sin instalar nada. Aparece el nombre del negocio del organizador. En inglés y español.
 Precios sin mensualidad: 1 evento $35, 5 eventos $125, 15 eventos $300. El acceso llega por correo en un máximo de 24 horas y los eventos comprados no vencen.
-Álbum: los invitados participan 7 días después del evento; luego el cliente tiene 30 días para descargar todo (30 días más cuestan $15); se guarda una copia 6 meses (recuperarla cuesta $30). Videos de hasta 50 MB y hasta 600 archivos.
+Álbum: los invitados y el cliente tienen 7 días después del evento para ver las fotos, y el cliente descarga todo en ese plazo; puede extenderlo hasta 30 días después del evento por $15 si lo pide antes de que terminen los 7 días; luego se guarda una copia 6 meses (recuperarla cuesta $30). Videos de hasta 50 MB y hasta 600 archivos.
 Reembolso: si avisa al menos 10 días antes de un evento cancelado, se devuelve lo pagado menos $5. https://photoevent.leimbekwebstudio.com/
 
 ## Multipad: editor de código gratis
 Gratis y sin cuenta, para Windows, Mac, Linux, Android, iPhone y iPad, o en el navegador. En español, inglés, portugués y francés. Hasta cuatro paneles por ventana y varias pantallas. Ejecuta HTML, JavaScript, Python y SQL; funciona sin internet una vez instalado. El Modo aula permite a docentes crear ejercicios, mandarlos como enlace y recibir entregas ya revisadas. https://multipad.leimbekwebstudio.com/
 
 ## DevPortal
-Cursos de HTML, CSS y JavaScript en español e inglés, con lecciones interactivas, examen y certificado en PDF. $15. https://shop.leimbekwebstudio.com/p/devportal
+Cursos de HTML, CSS y Java en español e inglés, con una introducción a JavaScript, lecciones interactivas, exámenes de HTML, CSS, JavaScript y Java, y certificado en PDF. $15. https://shop.leimbekwebstudio.com/p/devportal
 
 ## Leimbek Shop: tienda de productos digitales
 https://shop.leimbekwebstudio.com/ (español: https://shop.leimbekwebstudio.com/es/)
 Cursos, plantillas, herramientas e infografías. Pago único con tarjeta por Stripe; según el país también Apple Pay, Google Pay o Link. Sin crear cuenta. No se envía nada por correo postal.
 Entrega: enlaces en pantalla y por email al pagar. Cada enlace dura 7 días y 5 descargas; se piden nuevos en https://shop.leimbekwebstudio.com/es/help
 Licencia: uso personal y comercial, sin revender ni publicar los archivos originales.
-Reembolso: si el archivo no funciona o no es lo que describe la ficha, escribir a leimbekwebstudio@gmail.com dentro de los 5 días de la compra.
+Reembolso: si el archivo no funciona o no es lo que describe la ficha, escribir a contact@leimbekwebstudio.com dentro de los 5 días de la compra. HolaGo, que se compra en su propio sitio, tiene 7 días.
 Diferencia útil: una plantilla de $10 son archivos que el cliente adapta y publica por su cuenta; un sitio hecho por el estudio se diseña para su negocio y se entrega publicado, con precio en la propuesta.
 
 ## Datos que el sitio no publica
