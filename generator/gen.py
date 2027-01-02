@@ -390,7 +390,7 @@ def footer():
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:28px 32px">
 <div class="col o-fbrand" style="gap:14px">{brand}<p class="o-ftag">{e(T["foot_tag"])}</p></div>
 <nav class="col" aria-label="{e(X[LANG]["footnav"])}"><strong>{e(T["foot_h0"])}</strong>{nav}</nav>
-<div class="col"><strong>{e(T["foot_h1"])}</strong><a href="https://holago.leimbekwebstudio.com/">HolaGo</a><a href="https://english.leimbekwebstudio.com/">Passport to English</a><a href="{C.MULTIPAD}">Multipad</a><a href="https://shop.leimbekwebstudio.com/">Leimbek Shop</a></div>
+<div class="col"><strong>{e(T["foot_h1"])}</strong><a href="https://holago.leimbekwebstudio.com/">HolaGo</a><a href="https://english.leimbekwebstudio.com/">Passport to English</a><a href="{C.MULTIPAD}">Multipad</a><a href="https://shop.leimbekwebstudio.com/{"es/" if LANG == "es" else ""}">Leimbek Shop</a></div>
 <div class="col"><strong>{e(T["foot_h2"])}</strong><a href="{e(wa(T["wa_quote"]))}" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+17256001802">{X[LANG]["phone"]}</a><a href="mailto:{EMAIL}">{EMAIL}</a><a href="{C.GITHUB}">GitHub</a><span>{e(T["foot_city"])}</span></div>
 <div class="col"><strong>{e(X[LANG]["follow"])}</strong>{soc}</div>
 </div>
@@ -476,7 +476,7 @@ DEV = {
 def shop_section():
     n = NQ[LANG]
     cards = ''.join(
-        f'<a class="o-nqc" href="https://shop.leimbekwebstudio.com/p/{slug}"><img src="https://shop.leimbekwebstudio.com/uploads/{img}" alt="" width="400" height="300" loading="lazy" referrerpolicy="no-referrer"><div class="b"><p class="k">{e(cat)}</p><h3>{e(nm)}</h3><p class="d">{e(d)}</p><p class="go">{e(SHOP_LINK[LANG][:-2])}<span aria-hidden="true"> ›</span></p></div></a>'
+        f'<a class="o-nqc" href="https://shop.leimbekwebstudio.com/{"es/" if LANG == "es" else ""}p/{slug}"><img src="https://shop.leimbekwebstudio.com/uploads/{img}" alt="" width="400" height="300" loading="lazy" referrerpolicy="no-referrer"><div class="b"><p class="k">{e(cat)}</p><h3>{e(nm)}</h3><p class="d">{e(d)}</p><p class="go">{e(SHOP_LINK[LANG][:-2])}<span aria-hidden="true"> ›</span></p></div></a>'
         for cat, nm, d, pr, slug, img in n['items'])
     return (f'<section class="o-nq" id="leimbek-shop"><div class="o-wrap"><div class="o-nq-head"><div><h2>{e(n["h"])}</h2><p class="s">{e(n["sub"])}</p><p class="d">{e(n["p"])}</p></div>'
             f'<div class="o-nq-cta"><a class="o-btn o-btn-gold" href="{e(n["shop"])}" target="_blank" rel="noopener">{e(n["cta"])}</a></div></div>'
@@ -520,7 +520,7 @@ def body_home():
         if EXPORT and LANG == 'es' and p.get('cta') in ('Empezar la unidad 1 gratis', 'Empezar la prueba gratis'):
             p = {**p, 'cta': {'Empezar la unidad 1 gratis': 'Unidad 1 gratis', 'Empezar la prueba gratis': 'Prueba gratis'}[p['cta']]}
         if EXPORT and p['name'] == 'Leimbek Shop':
-            p = {**p, **DEV[LANG], 'logo': '', 'href': 'https://shop.leimbekwebstudio.com/p/devportal', 'devp': True}
+            p = {**p, **DEV[LANG], 'logo': '', 'href': f'https://shop.leimbekwebstudio.com/{"es/" if LANG == "es" else ""}p/devportal', 'devp': True}
         mark = (f'<img class="mk" src="{U(p["logo"])}" alt="">' if p['logo'] else f'<span class="mk" style="background:{p["color"]}" aria-hidden="true">{p["mark"]}</span>')
         if EXPORT and p.get('devp'):
             mark = '<img class="mk" src="https://shop.leimbekwebstudio.com/uploads/b9c1f1c551339a0616cb13e7.jpg" alt="" referrerpolicy="no-referrer" style="background:#fff;object-fit:cover">'
@@ -528,7 +528,7 @@ def body_home():
             mark = f'<img class="mk" src="{U("passport-icon")}" alt="" style="background:#fff;object-fit:contain;padding:3px">'
         act = (f'<div class="o-cardact" style="padding-top:6px"><a class="o-btn o-btn-gold" href="{e(p["href"])}">{e(p["cta"])}</a></div>') if EXPORT else f'<div>{pill(p["href"], p["cta"], "p-navy")}</div>'
         slug = SHOP_SLUG.get(p['name'])
-        shoplink = (f'<a class="shoplink" href="https://shop.leimbekwebstudio.com/p/{slug}" target="_blank" rel="noopener">{e(SHOP_LINK[LANG])}</a>' if slug else '<span class="shoplink"></span>')
+        shoplink = (f'<a class="shoplink" href="https://shop.leimbekwebstudio.com/{"es/" if LANG == "es" else ""}p/{slug}" target="_blank" rel="noopener">{e(SHOP_LINK[LANG])}</a>' if slug else '<span class="shoplink"></span>')
         prods += (f'<article class="card lift pc" style="background:#F4F5F8"><div class="bd" style="gap:14px"><div class="row" style="flex-wrap:nowrap;gap:14px">{mark}<div><h3 class="t4" style="font-size:22px">{e(p["name"])}</h3><span class="st">{e(p["st_label"])}</span></div></div>'
                   f'<p class="muted" style="font-size:17px">{e(p["d"])}</p>'
                   f'{act}{shoplink}</div></article>') if EXPORT else (f'<article class="card lift pc" style="background:#F4F5F8"><div class="bd" style="gap:14px"><div class="row" style="flex-wrap:nowrap;gap:14px">{mark}<div><h3 class="t4" style="font-size:22px">{e(p["name"])}</h3><span class="st">{e(p["st_label"])}</span></div></div>'
