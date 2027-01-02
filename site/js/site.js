@@ -29,3 +29,5 @@ else if("IntersectionObserver" in window){new IntersectionObserver(function(es,o
 if(pb)v.addEventListener("ended",function(){pb.textContent=pb.dataset.play});
 if(pb)pb.addEventListener("click",function(){if(v.ended){v.currentTime=0}if(v.paused){v.play();pb.textContent=pb.dataset.pause}else{v.pause();pb.textContent=pb.dataset.play}})}
 })();
+/* Bot del globo de WhatsApp (site/bot/). Si cambias bot.js o bot.css, sube el número de v. */
+(function(){var s=document.createElement("script");s.src="/bot/bot.js?v=1";document.body.appendChild(s)})();

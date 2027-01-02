@@ -93,6 +93,8 @@ else if("IntersectionObserver" in window){new IntersectionObserver(function(es,o
 if(pb)v.addEventListener("ended",function(){pb.textContent=pb.dataset.play});
 if(pb)pb.addEventListener("click",function(){if(v.ended){v.currentTime=0}if(v.paused){v.play();pb.textContent=pb.dataset.pause}else{v.pause();pb.textContent=pb.dataset.play}})}
 })();
+/* Bot del globo de WhatsApp (site/bot/). Si cambias bot.js o bot.css, sube el número de v. */
+(function(){var s=document.createElement("script");s.src="/bot/bot.js?v=1";document.body.appendChild(s)})();
 """
 
 ERR = {'en': 'Fill in your name and your message to continue.', 'es': 'Escribe tu nombre y tu mensaje para continuar.'}
@@ -102,8 +104,8 @@ PRIV_ROUTE = {'en': '/privacy/', 'es': '/es/privacidad/'}
 def route(lang, key):
     return gen.C.ROUTES[key][lang] if key in gen.C.ROUTES else PRIV_ROUTE[lang]
 PAGE_KEYS = ['home', 'services', 'products', 'projects', 'process', 'about', 'faq', 'privacy']
-PRIV_DESC = {'en': 'What this website does with your information: no cookies, no analytics, and a contact form that opens WhatsApp or email. Nothing is stored.',
-             'es': 'Qué hace este sitio con tu información: sin cookies ni analítica, y un formulario que abre WhatsApp o el correo. No guardamos nada.'}
+PRIV_DESC = {'en': 'What this website does with your information: no cookies, no analytics, and we only store the details you leave in the chat assistant.',
+             'es': 'Qué hace este sitio con tu información: sin cookies ni analítica, y solo guardamos los datos que dejas en el asistente del chat.'}
 OGDESC = {'en': 'Websites, booking systems and online stores for small businesses and schools.', 'es': 'Sitios web, sistemas de citas y tiendas en línea para pequeños negocios y escuelas.'}
 
 DESC_OVR = {
@@ -336,7 +338,7 @@ if __name__ == '__main__':
     _st = re.search(r'<style>(.*?)</style>', nf, re.S).group(1)
     _hash = "'sha256-" + base64.b64encode(_h.sha256(_st.encode()).digest()).decode() + "'"
     CSP = ("default-src 'none'; script-src 'self'; style-src 'self' " + _hash + "; style-src-attr 'unsafe-inline'; img-src 'self' data: https://shop.leimbekwebstudio.com; "
-           "font-src 'self'; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests")
+           "font-src 'self'; media-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests")
     ht = ('ErrorDocument 404 /404.html\nDirectoryIndex index.html\nOptions -Indexes\n\n<IfModule mod_rewrite.c>\nRewriteEngine On\n' + '\n'.join(rules) + '\n</IfModule>\n\n'
           '<IfModule mod_headers.c>\nHeader always set X-Content-Type-Options "nosniff"\nHeader always set Referrer-Policy "strict-origin-when-cross-origin"\n'
           'Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), accelerometer=(), gyroscope=(), magnetometer=(), browsing-topics=()"\nHeader always set X-Frame-Options "DENY"\n'

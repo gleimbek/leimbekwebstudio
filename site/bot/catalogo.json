@@ -1,0 +1,640 @@
+[
+ {
+  "s": "photoevent",
+  "en": "PhotoEvent: digital invitations and shared photo album for events",
+  "c": "tools",
+  "p": "35.00",
+  "es": "PhotoEvent: invitaciones digitales y álbum de fotos compartido para eventos"
+ },
+ {
+  "s": "holago-spanish-course",
+  "en": "HolaGo: complete Spanish course, A1 to C1",
+  "c": "courses",
+  "p": "10.00",
+  "es": "HolaGo: curso completo de español, de A1 a C1"
+ },
+ {
+  "s": "passport-to-english",
+  "en": "Passport to English: English for life and work in the U.S.",
+  "c": "courses",
+  "p": "10.99",
+  "es": "Passport to English: inglés para la vida y el trabajo en EE. UU."
+ },
+ {
+  "s": "lisbon-3-days",
+  "en": "Lisbon in 3 days: illustrated travel plan",
+  "c": "infographics",
+  "p": "1.00",
+  "es": "Lisboa en 3 días: plan de viaje ilustrado"
+ },
+ {
+  "s": "leimbek-ai-prompt-vault",
+  "en": "Leimbek AI Prompt Vault: 1,000 Premium AI Prompts",
+  "c": "tools",
+  "p": "10.00",
+  "es": "Leimbek AI Prompt Vault: 1,000 prompts de IA premium"
+ },
+ {
+  "s": "devportal",
+  "en": "DevPortal: web development course platform",
+  "c": "courses",
+  "p": "15.00",
+  "es": "DevPortal: plataforma de cursos de desarrollo web"
+ },
+ {
+  "s": "bakery-website-template",
+  "en": "Bakery Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para panadería, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "multipad-source",
+  "en": "Multipad source code: multi-window code editor",
+  "c": "tools",
+  "p": "12.00",
+  "es": "Código fuente de Multipad: editor de código multiventana"
+ },
+ {
+  "s": "architecture-studio-website-template",
+  "en": "Architecture Studio Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para estudio de arquitectura, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "nexus-dashboard",
+  "en": "Nexus Dashboard: Laravel SaaS admin template",
+  "c": "templates",
+  "p": "9.00",
+  "es": "Nexus Dashboard: plantilla de panel SaaS en Laravel"
+ },
+ {
+  "s": "car-dealership-website-template",
+  "en": "Car Dealership Website Template, Bilingual EN/ES (6 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para agencia de autos, bilingüe EN/ES (6 páginas)"
+ },
+ {
+  "s": "events-website-template",
+  "en": "Events Website Template, Bilingual EN/ES (6 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para organizadores de eventos, bilingüe EN/ES (6 páginas)"
+ },
+ {
+  "s": "boutique-website-template",
+  "en": "Boutique Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para boutique de ropa, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "toy-store-website-template",
+  "en": "Toy Store Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para juguetería, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "supermarket-website-template",
+  "en": "Supermarket Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para supermercado, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "dropshipping-website-template",
+  "en": "Dropshipping Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para dropshipping, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "bookstore-website-template",
+  "en": "Bookstore Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para librería, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "department-store-website-template",
+  "en": "Department Store Website Template, Bilingual EN/ES (6 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para tienda departamental, bilingüe EN/ES (6 páginas)"
+ },
+ {
+  "s": "photographer-website-template",
+  "en": "Photographer Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para fotógrafos, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "restaurant-website-template",
+  "en": "Restaurant Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para restaurante, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "beauty-salon-website-template",
+  "en": "Beauty Salon Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para salón de belleza, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "barbershop-website-template",
+  "en": "Barbershop Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para barbería, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "gym-website-template",
+  "en": "Gym Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para gimnasio, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "dental-clinic-website-template",
+  "en": "Dental Clinic Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para clínica dental, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "real-estate-website-template",
+  "en": "Real Estate Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web inmobiliaria, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "veterinary-website-template",
+  "en": "Veterinary Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para veterinaria, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "auto-repair-website-template",
+  "en": "Auto Repair Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para taller mecánico, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "florist-website-template",
+  "en": "Florist Website Template with Bouquet Builder, Bilingual EN/ES (6 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para florería con armador de ramos, bilingüe EN/ES (6 páginas)"
+ },
+ {
+  "s": "cleaning-service-website-template",
+  "en": "Cleaning Service Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para servicio de limpieza, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "dynamic-page-builder",
+  "en": "Dynamic Page Builder: HTML, CSS and JS playground",
+  "c": "tools",
+  "p": null,
+  "es": "Dynamic Page Builder: taller de HTML, CSS y JS"
+ },
+ {
+  "s": "pronunzia-master",
+  "en": "Pronunzia Master: English pronunciation guide",
+  "c": "courses",
+  "p": "5.00",
+  "es": "Pronunzia Master: guía de pronunciación en inglés"
+ },
+ {
+  "s": "printer-troubleshooting-cheat-sheet",
+  "en": "Printer Troubleshooting Cheat Sheet",
+  "c": "infographics",
+  "p": "3.00"
+ },
+ {
+  "s": "microsoft-365-outlook-cheat-sheet",
+  "en": "Microsoft 365 & Outlook Troubleshooting Cheat Sheet",
+  "c": "infographics",
+  "p": "3.00"
+ },
+ {
+  "s": "vpn-remote-access-cheat-sheet",
+  "en": "VPN & Remote Access Troubleshooting Cheat Sheet",
+  "c": "infographics",
+  "p": "3.00"
+ },
+ {
+  "s": "python-data-analyst-cheat-sheet",
+  "en": "Python for Data Analysts Cheat Sheet",
+  "c": "infographics",
+  "p": "3.00"
+ },
+ {
+  "s": "html-indentation-guide",
+  "en": "HTML Indentation Guide",
+  "c": "infographics",
+  "p": "3.00"
+ },
+ {
+  "s": "css-seen-in-3d",
+  "en": "CSS, seen in 3D",
+  "c": "infographics",
+  "p": "5.00"
+ },
+ {
+  "s": "html-seen-in-3d",
+  "en": "HTML, seen in 3D",
+  "c": "infographics",
+  "p": "5.00"
+ },
+ {
+  "s": "networks-seen-in-3d",
+  "en": "Computer networks, seen in 3D",
+  "c": "infographics",
+  "p": "5.00"
+ },
+ {
+  "s": "seen-in-3d-bundle",
+  "en": "CSS, HTML, Networks and AI seen in 3D: 4-book bundle",
+  "c": "infographics",
+  "p": "15.00"
+ },
+ {
+  "s": "ai-seen-in-3d",
+  "en": "AI, seen in 3D",
+  "c": "infographics",
+  "p": "5.00"
+ },
+ {
+  "s": "flexbox-grid",
+  "en": "CSS Flexbox vs Grid",
+  "c": "infographics",
+  "p": "3.00"
+ },
+ {
+  "s": "print-handwriting-practice-adults",
+  "en": "Print handwriting practice for adults",
+  "c": "tools",
+  "p": "7.00"
+ },
+ {
+  "s": "git",
+  "en": "Git Essentials",
+  "c": "infographics",
+  "p": "3.00"
+ },
+ {
+  "s": "large-print-cryptograms",
+  "en": "Large print cryptograms: kind sayings to decode",
+  "c": "tools",
+  "p": "5.00"
+ },
+ {
+  "s": "coffee-shop-website-template",
+  "en": "Coffee Shop Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para cafetería, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "law-firm-website-template",
+  "en": "Law Firm Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para despacho de abogados, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "js-dom",
+  "en": "JavaScript and the DOM",
+  "c": "infographics",
+  "p": "3.00"
+ },
+ {
+  "s": "garden-days-of-spring-word-search",
+  "en": "Garden Days of Spring: large print word search",
+  "c": "tools",
+  "p": "5.00"
+ },
+ {
+  "s": "accounting-website-template",
+  "en": "Accounting and Tax Office Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para oficina contable y de impuestos, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "coding-logic-puzzles-for-kids",
+  "en": "Coding logic puzzles for kids, ages 8 to 12",
+  "c": "tools",
+  "p": "5.00"
+ },
+ {
+  "s": "construction-website-template",
+  "en": "Construction Website Template, Bilingual EN/ES (6 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para constructora, bilingüe EN/ES (6 páginas)"
+ },
+ {
+  "s": "sql",
+  "en": "SQL Queries for Beginners",
+  "c": "infographics",
+  "p": "3.00"
+ },
+ {
+  "s": "us-citizenship-test-practice",
+  "en": "U.S. citizenship test practice (English and Spanish)",
+  "c": "tools",
+  "p": "7.00",
+  "es": "Práctica para el examen de ciudadanía (inglés y español)"
+ },
+ {
+  "s": "landscaping-website-template",
+  "en": "Landscaping Website Template, Bilingual EN/ES (6 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web de jardinería y paisajismo, bilingüe EN/ES (6 páginas)"
+ },
+ {
+  "s": "word-search-for-english-learners",
+  "en": "Word search for English learners (English and Spanish)",
+  "c": "tools",
+  "p": "5.00",
+  "es": "Sopas de letras para aprender inglés"
+ },
+ {
+  "s": "plumbing-website-template",
+  "en": "Plumbing Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para plomería, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "api-http",
+  "en": "REST APIs and HTTP",
+  "c": "infographics",
+  "p": "3.00"
+ },
+ {
+  "s": "html-css-practice-workbook",
+  "en": "HTML and CSS practice workbook",
+  "c": "tools",
+  "p": "7.00"
+ },
+ {
+  "s": "electrician-website-template",
+  "en": "Electrician Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para electricista, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "daycare-website-template",
+  "en": "Daycare Website Template, Bilingual EN/ES (6 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para guardería, bilingüe EN/ES (6 páginas)"
+ },
+ {
+  "s": "tutoring-website-template",
+  "en": "Tutoring Center Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para centro de tutorías, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "music-school-website-template",
+  "en": "Music School Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para escuela de música, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "yoga-studio-website-template",
+  "en": "Yoga Studio Website Template, Bilingual EN/ES (6 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para estudio de yoga, bilingüe EN/ES (6 páginas)"
+ },
+ {
+  "s": "tattoo-studio-website-template",
+  "en": "Tattoo Studio Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para estudio de tatuajes, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "pet-hotel-website-template",
+  "en": "Pet Boarding Website Template, Bilingual EN/ES (6 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para guardería de mascotas, bilingüe EN/ES (6 páginas)"
+ },
+ {
+  "s": "bed-and-breakfast-website-template",
+  "en": "Bed and Breakfast Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para hostal B&B, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "travel-agency-website-template",
+  "en": "Travel Agency Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para agencia de viajes, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "food-truck-website-template",
+  "en": "Food Truck Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para food truck, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "pizzeria-website-template",
+  "en": "Pizzeria Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para pizzería, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "ice-cream-website-template",
+  "en": "Ice Cream Shop Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para heladería, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "jewelry-website-template",
+  "en": "Jewelry Studio Website Template, Bilingual EN/ES (6 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para taller de joyería, bilingüe EN/ES (6 páginas)"
+ },
+ {
+  "s": "optician-website-template",
+  "en": "Optician Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para óptica, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "furniture-store-website-template",
+  "en": "Furniture Store Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para mueblería, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "pharmacy-website-template",
+  "en": "Pharmacy Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para farmacia, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "moving-company-website-template",
+  "en": "Moving Company Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para empresa de mudanzas, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "driving-school-website-template",
+  "en": "Driving School Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para escuela de manejo, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "wedding-venue-website-template",
+  "en": "Wedding Venue Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para salón de bodas, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "animal-shelter-website-template",
+  "en": "Animal Shelter Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para refugio de animales, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "dance-academy-website-template",
+  "en": "Dance Academy Website Template, Bilingual EN/ES (6 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para academia de danza, bilingüe EN/ES (6 páginas)"
+ },
+ {
+  "s": "laundry-website-template",
+  "en": "Laundry and Dry Cleaning Website Template, Bilingual EN/ES (5 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para lavandería y tintorería, bilingüe EN/ES (5 páginas)"
+ },
+ {
+  "s": "hardware-store-website-template",
+  "en": "Hardware Store Website Template, Bilingual EN/ES (6 pages)",
+  "c": "templates",
+  "p": "10.00",
+  "es": "Plantilla web para ferretería, bilingüe EN/ES (6 páginas)"
+ },
+ {
+  "s": "guia-indentacion-html",
+  "c": "infografias",
+  "p": "3.00",
+  "es": "Guía de indentación HTML"
+ },
+ {
+  "s": "guia-css-en-3d",
+  "c": "infografias",
+  "p": "5.00",
+  "es": "CSS, visto en 3D"
+ },
+ {
+  "s": "guia-html-en-3d",
+  "c": "infografias",
+  "p": "5.00",
+  "es": "HTML, visto en 3D"
+ },
+ {
+  "s": "guia-redes-en-3d",
+  "c": "infografias",
+  "p": "5.00",
+  "es": "Redes, vistas en 3D"
+ },
+ {
+  "s": "guia-ia-en-3d",
+  "c": "infografias",
+  "p": "5.00",
+  "es": "IA, vista en 3D"
+ },
+ {
+  "s": "coleccion-en-3d",
+  "c": "infografias",
+  "p": "15.00",
+  "es": "CSS, HTML, redes e IA en 3D: paquete de 4 libros"
+ },
+ {
+  "s": "sopas-de-letras-recuerdos",
+  "c": "herramientas",
+  "p": "5.00",
+  "es": "Sopas de letras en letra grande: recuerdos de nuestra tierra"
+ },
+ {
+  "s": "aprende-ingles-paso-a-paso",
+  "c": "herramientas",
+  "p": "7.00",
+  "es": "Aprende inglés paso a paso: cuaderno para adultos"
+ },
+ {
+  "s": "guia-flexbox-grid",
+  "c": "infografias",
+  "p": "3.00",
+  "es": "CSS Flexbox vs Grid"
+ },
+ {
+  "s": "guia-git",
+  "c": "infografias",
+  "p": "3.00",
+  "es": "Git esencial"
+ },
+ {
+  "s": "crucigramas-latinos-letra-grande",
+  "c": "herramientas",
+  "p": "5.00",
+  "es": "Crucigramas en letra grande: sabores y lugares de Latinoamérica"
+ },
+ {
+  "s": "guia-js-dom",
+  "c": "infografias",
+  "p": "3.00",
+  "es": "JavaScript y el DOM"
+ },
+ {
+  "s": "guia-sql",
+  "c": "infografias",
+  "p": "3.00",
+  "es": "Consultas SQL para principiantes"
+ },
+ {
+  "s": "guia-api-http",
+  "c": "infografias",
+  "p": "3.00",
+  "es": "APIs REST y HTTP"
+ }
+]
