@@ -1,0 +1,6 @@
+<Files "common.php">
+Require all denied
+</Files>
+<FilesMatch "\.(csv|log|md)$">
+Require all denied
+</FilesMatch>
