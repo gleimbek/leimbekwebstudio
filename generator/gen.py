@@ -395,7 +395,7 @@ def footer():
 <div class="col"><strong>{e(X[LANG]["follow"])}</strong>{soc}</div>
 </div>
 <div style="border-top:1px solid #DDE1EA;padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px"><p>© 2027 Leimbek Web Studio. {e(T["rights"])}</p><a href="{H("privacy")}">{e(X[LANG]["privacy"])}</a></div>
-</div></footer>''' + (f'<a class="o-waf" href="{e(wa(T["wa_quote"]))}" target="_blank" rel="noopener" aria-label="{e(T["wa_float"])} {e(X[LANG]["newtab"])}">{WA_SVG}</a>' if EXPORT else '')
+</div></footer>''' + (f'<aside aria-label="WhatsApp"><a class="o-waf" href="{e(wa(T["wa_quote"]))}" target="_blank" rel="noopener" aria-label="{e(T["wa_float"])} {e(X[LANG]["newtab"])}">{WA_SVG}</a></aside>' if EXPORT else '')
 
 def more(text, key=''):
     return f'<p style="margin-top:36px;text-align:center"><a class="tl" href="{H(key)}">{e(text)}<span aria-hidden="true"> ›</span></a></p>'
