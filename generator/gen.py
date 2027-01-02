@@ -454,13 +454,13 @@ GOOGLE_NOTE = {
  'es': 'Preparamos tu sitio para Google y Maps, para que las personas cerca de ti que buscan lo que vendes tengan más posibilidades de encontrarte. No podemos prometer una posición concreta en los resultados.'}
 
 NQ = {
- 'en': dict(h='Leimbek Shop', sub='The online store for digital products', p='Templates, ebooks, courses and digital tools to learn, work and create. You pay once and download right away.',
+ 'en': dict(h='Leimbek Shop', sub='The online store for digital products', p='Templates, ebooks, courses and digital tools to learn, work and create. You pay once and download right away. Passport to English is a monthly plan.',
             cta='Explore Leimbek Shop', all='See all products', from_='From $1', shop='https://shop.leimbekwebstudio.com/',
             items=[('Tools', 'Leimbek AI Prompt Vault', '1,000 premium AI prompts for entrepreneurs and professionals', '$10', 'leimbek-ai-prompt-vault', 'b5e1b44a8ca17890d7c748ed.jpg'),
                    ('Templates', 'Bakery Website Template', 'Bilingual EN/ES site, 5 pages', '$10', 'bakery-website-template', 'd9c4db5583045a4e45e64130.jpg'),
                    ('Tools', 'Dynamic Page Builder', 'An HTML, CSS and JS playground', 'Free', 'dynamic-page-builder', '6784a35f6c6ee0b2b3ea.webp'),
                    ('Infographics', 'Lisbon in 3 days', 'An illustrated travel plan', '$1', 'lisbon-3-days', 'lisbon-3-days-leimbek-en.webp')]),
- 'es': dict(h='Leimbek Shop', sub='La tienda en línea de productos digitales', p='Plantillas, ebooks, cursos y herramientas digitales para aprender, trabajar y crear. Pagas una vez y descargas al instante.',
+ 'es': dict(h='Leimbek Shop', sub='La tienda en línea de productos digitales', p='Plantillas, ebooks, cursos y herramientas digitales para aprender, trabajar y crear. Pagas una vez y descargas al instante. Passport to English es un plan mensual.',
             cta='Explora Leimbek Shop', all='Ver todos los productos', from_='Desde $1', shop='https://shop.leimbekwebstudio.com/es/',
             items=[('Herramientas', 'Leimbek AI Prompt Vault', '1,000 prompts de IA para emprendedores y profesionales', '$10', 'leimbek-ai-prompt-vault', '4c2fb549712c76854f9f4324.jpg'),
                    ('Plantillas', 'Plantilla web para panadería', 'Sitio bilingüe EN/ES, 5 páginas', '$10', 'bakery-website-template', 'd9c4db5583045a4e45e64130.jpg'),
