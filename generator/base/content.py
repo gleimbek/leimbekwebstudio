@@ -443,7 +443,7 @@ T['es'] = dict(
     title='Proyectos | Leimbek Web Studio',
     desc='Sistemas de citas, sitios web y herramientas para educación hechos por Leimbek Web Studio para negocios en Estados Unidos y Latinoamérica.',
     h1='Proyectos',
-    lede='Trabajo para negocios y escuelas en Estados Unidos y Latinoamérica. Todos están en línea: ábrelos y pruébalos.',
+    lede='Trabajos para negocios y escuelas en Estados Unidos y Latinoamérica. Todos están en línea: ábrelos y pruébalos.',
     built_label='Qué hicimos', open_label='Abrir el proyecto', like_cta='Quiero uno así',
     stats=[('8', 'proyectos en línea'), ('2', 'países: Estados Unidos y Argentina'), ('2', 'idiomas en casi todos los sitios')],
     end_h='Tu negocio puede ser el próximo en esta página.', end_p='Cuéntanos qué vendes y te mandamos una propuesta con diseño y precio, sin costo.',

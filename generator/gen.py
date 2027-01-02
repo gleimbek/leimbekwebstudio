@@ -744,7 +744,7 @@ def body_process():
 TEAM = {
   'en': [
     ('gustavo-about.webp', 'Gustavo Leimbek', 'Founder and web developer',
-     'Gustavo worked 15 years in the editorial systems department of a newspaper in Mexico, the last 10 as its head. Since 2016 he gives remote IT support in the United States, and for more than three years he has built websites, booking systems and online stores. He holds an A.A.S. in Software & Web Development.'),
+     'Gustavo worked 15 years in the editorial systems department of a newspaper in Mexico, the last 10 as its head. Since 2016 he has provided remote IT support in the United States, and for more than three years he has built websites, booking systems and online stores. He holds an A.A.S. in Software & Web Development.'),
     ('jesse-about.webp', 'Jesse Leimbek', 'Co-founder',
      'Jesse has a B.A. in Graphic Design from San José State University and has worked as a substitute teacher in Clark County elementary schools since 2019. He holds a 120-hour TESOL certificate and works in English and Spanish.')],
   'es': [
