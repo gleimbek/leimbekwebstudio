@@ -797,14 +797,14 @@ PRIV = {
    ('What the contact form does', 'The form does not store or send anything by itself. When you press the WhatsApp or email button, your device opens WhatsApp or your email app with the details you typed. You decide whether to send them. Leimbek Web Studio only receives what you send.'),
    ('Cookies and analytics', 'This website does not set cookies and does not use analytics or advertising trackers. Fonts and most images load from this site. Product screenshots load from our store, shop.leimbekwebstudio.com. Our web host keeps standard server logs (IP address, browser and date).'),
    ('What we do with messages you send', 'We use your message to reply to you and to prepare a quote. We do not sell it or share it for advertising. WhatsApp (Meta) or your email provider will process the message under their own policies.'),
-   ('Payments', 'This site does not take payments. HolaGo, Passport to English and Leimbek Shop take card payments through Stripe on their own sites, and each has its own terms.'),
+   ('Payments', 'This site does not take payments. HolaGo, Passport to English, PhotoEvent and Leimbek Shop take card payments through Stripe on their own sites, and each has its own terms.'),
    ('Links to other sites', 'Some links open WhatsApp, social networks and our other sites in a new tab. Those sites have their own privacy practices.'),
    ('Contact', 'To ask about or delete a message you sent us, write to ' + EMAIL + '.')]),
  'es': dict(h1='Política de privacidad', lede='Qué hace este sitio con tu información. Es corta porque el sitio recoge muy poco.', secs=[
    ('Qué hace el formulario de contacto', 'El formulario no guarda ni envía nada por sí solo. Al tocar el botón de WhatsApp o de correo, tu dispositivo abre WhatsApp o tu app de correo con los datos que escribiste. Tú decides si los envías. Leimbek Web Studio solo recibe lo que tú envías.'),
    ('Cookies y analítica', 'Este sitio no usa cookies, analítica ni rastreadores de publicidad. Las fuentes y la mayoría de las imágenes se cargan desde este sitio. Las capturas de productos se cargan desde nuestra tienda, shop.leimbekwebstudio.com. Nuestro hosting guarda registros estándar del servidor (dirección IP, navegador y fecha).'),
    ('Qué hacemos con los mensajes que envías', 'Usamos tu mensaje para responderte y preparar una cotización. No lo vendemos ni lo compartimos con fines de publicidad. WhatsApp (Meta) o tu proveedor de correo procesan el mensaje según sus propias políticas.'),
-   ('Pagos', 'Este sitio no cobra. HolaGo, Passport to English y Leimbek Shop cobran con tarjeta mediante Stripe en sus propios sitios, y cada uno tiene sus propios términos.'),
+   ('Pagos', 'Este sitio no cobra. HolaGo, Passport to English, PhotoEvent y Leimbek Shop cobran con tarjeta mediante Stripe en sus propios sitios, y cada uno tiene sus propios términos.'),
    ('Enlaces a otros sitios', 'Algunos enlaces abren WhatsApp, redes sociales y nuestros otros sitios en una pestaña nueva. Esos sitios tienen sus propias prácticas de privacidad.'),
    ('Contacto', 'Para consultar o borrar un mensaje que nos enviaste, escribe a ' + EMAIL + '.')]),
 }
