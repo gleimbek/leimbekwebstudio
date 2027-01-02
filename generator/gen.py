@@ -656,7 +656,7 @@ def body_products():
         mark = (f'<img class="mk" src="{U(p["logo"])}" alt="">' if p['logo'] else f'<span class="mk" style="background:{p["color"]}" aria-hidden="true">{p["mark"]}</span>')
         if EXPORT and p['name'] == 'Passport to English':
             mark = f'<img class="mk" src="{U("passport-icon")}" alt="" style="background:#fff;object-fit:contain;padding:3px">'
-        cap = f'<p class="muted sm" style="padding-top:10px">{e(pg["preview_label"])}</p>' if p['preview'] else ''
+        cap = f'<p class="muted sm" style="padding-top:10px">{e(pg["preview_label"])}</p>' if p['preview'] and p['name'] != 'Leimbek Shop' else ''
         out += f'''
 <section class="sec {"mist" if n % 2 == 0 else ""}"><div class="w"><div class="feat{" flip" if n % 2 else ""}">
 <div>{browser(PRODIMG.get(p["img"], p["img"]), PRALT[LANG].get(p["img"], p["name"]))}{cap}</div>
