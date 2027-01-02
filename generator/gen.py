@@ -264,7 +264,7 @@ def device(img, mimg, alt):
 WA_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg>'
 
 def header_orig(active):
-    shop = f'<a href="https://shop.leimbekwebstudio.com/" target="_blank" rel="noopener">{"Leimbek Shop" if LANG == "es" else "Leimbek Shop"}</a>'
+    shop = f'<a href="https://shop.leimbekwebstudio.com/{"es/" if LANG == "es" else ""}" target="_blank" rel="noopener">{"Leimbek Shop" if LANG == "es" else "Leimbek Shop"}</a>'
     items = [f'<a href="{H(k)}"{" aria-current=\"page\"" if k == active else ""}>{e(T["nav"][k])}</a>' for k in C.ROUTES]
     items.insert(1, shop)
     nav = mnav = ''.join(items)
@@ -463,9 +463,9 @@ NQ = {
  'es': dict(h='Leimbek Shop', sub='La tienda en línea de productos digitales', p='Plantillas, ebooks, cursos y herramientas digitales para aprender, trabajar y crear. Pagas una vez y descargas al instante.',
             cta='Explora Leimbek Shop', all='Ver todos los productos', from_='Desde $1', shop='https://shop.leimbekwebstudio.com/es/',
             items=[('Herramientas', 'Leimbek AI Prompt Vault', '1,000 prompts de IA para emprendedores y profesionales', '$10', 'leimbek-ai-prompt-vault', '4c2fb549712c76854f9f4324.jpg'),
-                   ('Plantillas', 'Bakery Website Template', 'Sitio bilingüe EN/ES, 5 páginas', '$10', 'bakery-website-template', 'd9c4db5583045a4e45e64130.jpg'),
+                   ('Plantillas', 'Plantilla web para panadería', 'Sitio bilingüe EN/ES, 5 páginas', '$10', 'bakery-website-template', 'd9c4db5583045a4e45e64130.jpg'),
                    ('Herramientas', 'Dynamic Page Builder', 'Un taller de HTML, CSS y JS', 'Gratis', 'dynamic-page-builder', '6784a35f6c6ee0b2b3ea.webp'),
-                   ('Infografías', 'Lisbon in 3 days', 'Un plan de viaje ilustrado', '$1', 'lisbon-3-days', 'lisbon-3-days-leimbek-es.webp')]),
+                   ('Infografías', 'Lisboa en 3 días', 'Un plan de viaje ilustrado', '$1', 'lisbon-3-days', 'lisbon-3-days-leimbek-es.webp')]),
 }
 DEV = {
  'en': dict(name='DevPortal', st_label='Available', d='A web development course platform: HTML, CSS and JavaScript courses with interactive lessons and certification exams, in English and Spanish.',
