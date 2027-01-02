@@ -394,7 +394,7 @@ def footer():
 <div class="col"><strong>{e(T["foot_h2"])}</strong><a href="{e(wa(T["wa_quote"]))}" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+17256001802">{X[LANG]["phone"]}</a><a href="mailto:{EMAIL}">{EMAIL}</a><a href="{C.GITHUB}">GitHub</a><span>{e(T["foot_city"])}</span></div>
 <div class="col"><strong>{e(X[LANG]["follow"])}</strong>{soc}</div>
 </div>
-<div style="border-top:1px solid #DDE1EA;padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px"><p>© 2026 Leimbek Web Studio. {e(T["rights"])}</p><a href="{H("privacy")}">{e(X[LANG]["privacy"])}</a></div>
+<div style="border-top:1px solid #DDE1EA;padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px"><p>© 2027 Leimbek Web Studio. {e(T["rights"])}</p><a href="{H("privacy")}">{e(X[LANG]["privacy"])}</a></div>
 </div></footer>''' + (f'<a class="o-waf" href="{e(wa(T["wa_quote"]))}" target="_blank" rel="noopener" aria-label="{e(T["wa_float"])} {e(X[LANG]["newtab"])}">{WA_SVG}</a>' if EXPORT else '')
 
 def more(text, key=''):
