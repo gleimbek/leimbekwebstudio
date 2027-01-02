@@ -468,9 +468,9 @@ NQ = {
                    ('Infografías', 'Lisboa en 3 días', 'Un plan de viaje ilustrado', '$1', 'lisbon-3-days', 'lisbon-3-days-leimbek-es.webp')]),
 }
 DEV = {
- 'en': dict(name='DevPortal', st_label='Available', d='A web development course platform: HTML, CSS and JavaScript courses with interactive lessons and certification exams, in English and Spanish.',
+ 'en': dict(name='DevPortal', st_label='Available', d='A web development course platform: HTML, CSS and Java courses with interactive lessons and certification exams, in English and Spanish.',
             price='$15 one-time', price_note='Instant download', cta='See DevPortal'),
- 'es': dict(name='DevPortal', st_label='Disponible', d='Una plataforma de cursos de desarrollo web: HTML, CSS y JavaScript con lecciones interactivas y exámenes de certificación, en español e inglés.',
+ 'es': dict(name='DevPortal', st_label='Disponible', d='Una plataforma de cursos de desarrollo web: HTML, CSS y Java con lecciones interactivas y exámenes de certificación, en español e inglés.',
             price='$15 pago único', price_note='Descarga inmediata', cta='Ver DevPortal')}
 
 def shop_section():
