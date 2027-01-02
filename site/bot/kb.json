@@ -1,0 +1,787 @@
+{
+  "whatsapp": "17256001802",
+  "faq": [
+    {
+      "id": "precio",
+      "menu": true,
+      "label": {
+        "es": "¿Cuánto cuesta?",
+        "en": "How much does it cost?"
+      },
+      "kw": {
+        "es": [
+          "cuanto cuesta",
+          "cuanto cobra",
+          "cuanto sale",
+          "cuanto vale",
+          "cuanto costaria",
+          "cuanto me costaria",
+          "precio",
+          "costo",
+          "cuest",
+          "tarifa",
+          "presupuesto",
+          "cotiza"
+        ],
+        "en": [
+          "how much",
+          "price",
+          "pricing",
+          "cost",
+          "quote",
+          "rates",
+          "budget"
+        ]
+      },
+      "a": {
+        "es": "Depende de lo que necesites: no cuesta lo mismo una página de presentación que una tienda. Te damos el precio por escrito antes de empezar, sin costo y sin compromiso. Solo pagas si apruebas la propuesta.",
+        "en": "It depends on what you need: a business page does not cost the same as a store. You get the price in writing before we start, free and with no commitment. You only pay if you approve the proposal."
+      }
+    },
+    {
+      "id": "web",
+      "menu": true,
+      "label": {
+        "es": "Sitio web para mi negocio",
+        "en": "A website for my business"
+      },
+      "kw": {
+        "es": [
+          "sitio web",
+          "pagina web",
+          "sitio",
+          "pagina",
+          "landing",
+          "web para"
+        ],
+        "en": [
+          "website",
+          "web site",
+          "web page",
+          "landing page",
+          "site for"
+        ]
+      },
+      "a": {
+        "es": "Hacemos sitios que explican qué vendes y hacen que te escriban. Incluye páginas de inicio, servicios o menú, galería, nosotros y contacto, diseño con tu logo y colores, español, inglés o los dos, y botón de WhatsApp.\n\nDe ti necesitamos tu logo si tienes, fotos y tu lista de servicios o precios. Los textos los podemos escribir contigo.",
+        "en": "We build sites that explain what you sell and get people to message you. It includes home, services or menu, gallery, about and contact pages, a design based on your logo and colors, English, Spanish or both, and a WhatsApp button.\n\nFrom you we need your logo if you have one, photos, and your services or prices. We can write the texts with you."
+      },
+      "w": 0.4
+    },
+    {
+      "id": "citas",
+      "menu": true,
+      "label": {
+        "es": "Sistema de citas",
+        "en": "Booking system"
+      },
+      "kw": {
+        "es": [
+          "cita",
+          "citas",
+          "reserv",
+          "agend",
+          "calendario"
+        ],
+        "en": [
+          "booking",
+          "bookings",
+          "appointment",
+          "schedul",
+          "calendar",
+          "reservation"
+        ]
+      },
+      "a": {
+        "es": "Tus clientes reservan desde el celular y tú administras todo desde un panel: aceptas, mueves o cancelas citas y editas servicios, precios y fotos. Se puede agregar al sitio que ya tienes.",
+        "en": "Customers book from their phone and you manage everything from a dashboard: accept, move or cancel appointments and edit services, prices and photos. It can be added to the website you already have."
+      }
+    },
+    {
+      "id": "tienda",
+      "menu": true,
+      "label": {
+        "es": "Tienda en línea",
+        "en": "Online store"
+      },
+      "kw": {
+        "es": [
+          "tienda",
+          "vender en linea",
+          "vender por internet",
+          "ecommerce",
+          "carrito",
+          "stripe",
+          "cobrar con tarjeta"
+        ],
+        "en": [
+          "online store",
+          "store",
+          "shop",
+          "ecommerce",
+          "sell online",
+          "stripe",
+          "card payment"
+        ]
+      },
+      "a": {
+        "es": "Vendes productos o descargas y cobras con tarjeta mediante Stripe. Incluye catálogo con fotos y precios, entrega automática de archivos digitales y un panel con tus ventas. La cuenta de Stripe va a nombre de tu negocio y te ayudamos a abrirla.",
+        "en": "You sell products or downloads and take card payments with Stripe. It includes a catalog with photos and prices, automatic delivery of digital files and a sales dashboard. The Stripe account is in your business name and we help you open it."
+      }
+    },
+    {
+      "id": "educacion",
+      "menu": false,
+      "label": {
+        "es": "Herramientas para educación",
+        "en": "Tools for education"
+      },
+      "kw": {
+        "es": [
+          "curso",
+          "escuela",
+          "academia",
+          "educacion",
+          "clase",
+          "maestr",
+          "docente",
+          "profesor",
+          "tutor",
+          "examen"
+        ],
+        "en": [
+          "course",
+          "school",
+          "academy",
+          "education",
+          "class",
+          "teacher",
+          "tutor",
+          "exam",
+          "lesson"
+        ]
+      },
+      "a": {
+        "es": "Creamos cursos, ejercicios y material de clase en la web: módulos y lecciones, exámenes que se califican solos y certificado en PDF al terminar. En español, inglés o los dos.",
+        "en": "We build courses, exercises and class materials on the web: modules and lessons, exams that grade themselves and a PDF certificate on completion. In English, Spanish or both."
+      }
+    },
+    {
+      "id": "soporte",
+      "menu": true,
+      "label": {
+        "es": "Soporte para mi sitio",
+        "en": "Support for my site"
+      },
+      "kw": {
+        "es": [
+          "soporte",
+          "mantenimiento",
+          "deja de funcionar",
+          "dejo de funcionar",
+          "no funciona",
+          "se cayo",
+          "se me cayo",
+          "esta caido",
+          "arregl",
+          "reparar",
+          "copias de seguridad",
+          "respaldo"
+        ],
+        "en": [
+          "support",
+          "maintenance",
+          "stops working",
+          "stopped working",
+          "not working",
+          "broken",
+          "fix",
+          "backup",
+          "is down"
+        ]
+      },
+      "a": {
+        "es": "Con el servicio de soporte y mantenimiento hacemos cambios de textos, fotos y precios, copias de seguridad, revisiones del sitio, arreglos y ayuda con dominio, hosting y correo. Es opcional.",
+        "en": "Our support and maintenance service covers text, photo and price updates, backups, site checks, fixes, and help with domain, hosting and email. It is optional."
+      }
+    },
+    {
+      "id": "mensual",
+      "menu": false,
+      "label": {
+        "es": "¿Hay costos mensuales?",
+        "en": "Are there monthly costs?"
+      },
+      "kw": {
+        "es": [
+          "mensual",
+          "cada mes",
+          "al mes",
+          "mensualidad",
+          "anual",
+          "renovacion"
+        ],
+        "en": [
+          "monthly",
+          "per month",
+          "every month",
+          "yearly",
+          "annual",
+          "subscription"
+        ]
+      },
+      "a": {
+        "es": "El dominio y el hosting tienen un costo anual que se paga al proveedor, y la propuesta los muestra aparte. El servicio de soporte y mantenimiento es opcional.",
+        "en": "The domain and the hosting have a yearly cost paid to the provider, and the proposal lists them separately. The support and maintenance service is optional."
+      }
+    },
+    {
+      "id": "tiempo",
+      "menu": true,
+      "label": {
+        "es": "¿Cuánto tarda?",
+        "en": "How long does it take?"
+      },
+      "kw": {
+        "es": [
+          "cuanto tarda",
+          "cuanto tiempo",
+          "cuanto demora",
+          "tarda",
+          "demora",
+          "plazo",
+          "fecha de entrega",
+          "cuando estaria",
+          "para cuando"
+        ],
+        "en": [
+          "how long",
+          "how soon",
+          "timeline",
+          "turnaround",
+          "delivery date",
+          "when would",
+          "deadline"
+        ]
+      },
+      "a": {
+        "es": "Junto con la propuesta te damos la fecha de entrega. Un sitio de presentación suele estar listo mucho antes que un sistema de citas o una tienda.",
+        "en": "The delivery date comes with the proposal. A business page is usually ready well before a booking system or a store."
+      }
+    },
+    {
+      "id": "proceso",
+      "menu": false,
+      "label": {
+        "es": "¿Cómo trabajan?",
+        "en": "How do you work?"
+      },
+      "kw": {
+        "es": [
+          "como trabajan",
+          "proceso",
+          "pasos",
+          "como empez",
+          "como empiez",
+          "vista previa"
+        ],
+        "en": [
+          "how do you work",
+          "process",
+          "steps",
+          "how do i start",
+          "get started",
+          "preview"
+        ]
+      },
+      "a": {
+        "es": "Son cuatro pasos:\n1. Nos cuentas de tu negocio.\n2. Te mandamos una propuesta y el precio por escrito, gratis.\n3. Lo construimos y pides cambios con un enlace de vista previa.\n4. Lo publicamos y te enseñamos a usarlo.",
+        "en": "Four steps:\n1. You tell us about your business.\n2. We send a written proposal and price, free.\n3. We build it and you ask for changes on a preview link.\n4. We launch it and show you how to use it."
+      }
+    },
+    {
+      "id": "dominio",
+      "menu": false,
+      "label": {
+        "es": "Dominio y correo",
+        "en": "Domain and email"
+      },
+      "kw": {
+        "es": [
+          "dominio",
+          "hosting",
+          "correo con",
+          "correo propio",
+          "correo profesional",
+          "correo empresarial"
+        ],
+        "en": [
+          "domain",
+          "hosting",
+          "business email",
+          "email address with",
+          "custom email"
+        ]
+      },
+      "a": {
+        "es": "Si ya tienes dominio, lo conservas y lo conectamos al sitio nuevo. Siempre queda registrado a tu nombre o al de tu negocio. También configuramos correos como info@tunegocio.com con tu proveedor de hosting.",
+        "en": "If you already have a domain, you keep it and we connect it to the new site. It is always registered in your name or your business name. We also set up addresses like info@yourbusiness.com with your hosting provider."
+      }
+    },
+    {
+      "id": "editar",
+      "menu": false,
+      "label": {
+        "es": "¿Puedo actualizarlo yo?",
+        "en": "Can I update it myself?"
+      },
+      "kw": {
+        "es": [
+          "actualizar",
+          "editar",
+          "modificar",
+          "cambiar yo",
+          "hacer cambios",
+          "no se nada de tecnologia"
+        ],
+        "en": [
+          "update it",
+          "update the site",
+          "edit it",
+          "edit the site",
+          "make changes",
+          "change it myself",
+          "not tech",
+          "nothing about tech"
+        ]
+      },
+      "a": {
+        "es": "Sí. Te enseñamos a cambiar textos, fotos y precios, aunque no sepas nada de tecnología. Para cambios más grandes nos puedes pedir ayuda.",
+        "en": "Yes. We show you how to change texts, photos and prices, even if you know nothing about tech. For bigger changes you can ask us."
+      }
+    },
+    {
+      "id": "google",
+      "menu": false,
+      "label": {
+        "es": "¿Voy a salir en Google?",
+        "en": "Will I show up on Google?"
+      },
+      "kw": {
+        "es": [
+          "google",
+          "seo",
+          "buscador",
+          "posicionamiento"
+        ],
+        "en": [
+          "google",
+          "seo",
+          "search engine",
+          "ranking"
+        ]
+      },
+      "a": {
+        "es": "Preparamos tu sitio para Google y Maps con títulos, descripciones y mapa del sitio, para que sea más fácil encontrarte. No podemos prometer una posición específica en los resultados.",
+        "en": "We prepare your site for Google and Maps with titles, descriptions and a sitemap, so you are easier to find. We cannot promise a specific position in the results."
+      }
+    },
+    {
+      "id": "zona",
+      "menu": false,
+      "label": {
+        "es": "¿Dónde trabajan?",
+        "en": "Where do you work?"
+      },
+      "kw": {
+        "es": [
+          "donde estan",
+          "donde se ubican",
+          "ubicacion",
+          "las vegas",
+          "otra ciudad",
+          "otro estado",
+          "otro pais",
+          "mexico",
+          "latinoamerica",
+          "idioma",
+          "hablan"
+        ],
+        "en": [
+          "where are you",
+          "located",
+          "location",
+          "las vegas",
+          "another city",
+          "another state",
+          "another country",
+          "latin america",
+          "language",
+          "speak"
+        ]
+      },
+      "a": {
+        "es": "Estamos en Las Vegas y todo se hace en línea: trabajamos con negocios en Estados Unidos y Latinoamérica. Atendemos en español, inglés y portugués.",
+        "en": "We are in Las Vegas and everything happens online: we work with businesses in the United States and Latin America. We help you in English, Spanish and Portuguese."
+      }
+    },
+    {
+      "id": "proyectos",
+      "menu": false,
+      "label": {
+        "es": "Ver proyectos",
+        "en": "See projects"
+      },
+      "kw": {
+        "es": [
+          "proyecto",
+          "portafolio",
+          "ejemplo",
+          "trabajos",
+          "otros clientes"
+        ],
+        "en": [
+          "projects",
+          "portfolio",
+          "example",
+          "past work",
+          "previous work"
+        ]
+      },
+      "a": {
+        "es": "Hemos hecho sitios para JC Events, Guille Autos y Kön Arquitectura, entre otros. Puedes verlos aquí: https://leimbekwebstudio.com/es/proyectos/",
+        "en": "We have built sites for JC Events, Guille Autos and Kön Arquitectura, among others. See them here: https://leimbekwebstudio.com/projects/"
+      }
+    },
+    {
+      "id": "holago",
+      "menu": false,
+      "label": {
+        "es": "Curso de español",
+        "en": "Spanish course"
+      },
+      "kw": {
+        "es": [
+          "holago",
+          "aprender espanol",
+          "curso de espanol",
+          "cursos de espanol",
+          "clases de espanol"
+        ],
+        "en": [
+          "holago",
+          "learn spanish",
+          "spanish course"
+        ]
+      },
+      "a": {
+        "es": "HolaGo es nuestro curso de español: 50 unidades de cero a avanzado, con ayuda en inglés, coreano, chino y japonés. Cuesta $10 una sola vez y la unidad 1 es gratis: https://holago.leimbekwebstudio.com/",
+        "en": "HolaGo is our Spanish course: 50 units from zero to advanced, with help in English, Korean, Chinese and Japanese. It costs $10 once and unit 1 is free: https://holago.leimbekwebstudio.com/"
+      },
+      "w": 5
+    },
+    {
+      "id": "ingles",
+      "menu": false,
+      "label": {
+        "es": "Curso de inglés",
+        "en": "English course"
+      },
+      "kw": {
+        "es": [
+          "passport",
+          "aprender ingles",
+          "curso de ingles",
+          "cursos de ingles",
+          "clases de ingles",
+          "ciudadania"
+        ],
+        "en": [
+          "passport to english",
+          "learn english",
+          "english course",
+          "english class",
+          "citizenship"
+        ]
+      },
+      "a": {
+        "es": "Passport to English es nuestro curso de inglés para la vida y el trabajo en Estados Unidos: 50 unidades y 8 rutas de trabajo, con ayuda en 8 idiomas. Desde $10.99 al mes, con 7 días gratis sin tarjeta. También hay planes familiares y para empresas: https://english.leimbekwebstudio.com/pricing.html",
+        "en": "Passport to English is our English course for life and work in the United States: 50 units and 8 career tracks, with help in 8 languages. From $10.99 a month, with 7 days free and no card. There are family and company plans too: https://english.leimbekwebstudio.com/pricing.html"
+      },
+      "w": 5
+    },
+    {
+      "id": "photoevent",
+      "menu": false,
+      "label": {
+        "es": "PhotoEvent",
+        "en": "PhotoEvent"
+      },
+      "kw": {
+        "es": [
+          "photoevent",
+          "invitacion",
+          "album de fotos",
+          "quinceanera",
+          "boda"
+        ],
+        "en": [
+          "photoevent",
+          "invitation",
+          "photo album",
+          "quinceanera",
+          "wedding"
+        ]
+      },
+      "a": {
+        "es": "PhotoEvent es para organizadores de eventos: invitaciones digitales y un álbum donde los invitados suben fotos y videos con un código QR, sin instalar nada. 1 evento cuesta $35, 5 eventos $125 y 15 eventos $300, sin mensualidad: https://photoevent.leimbekwebstudio.com/",
+        "en": "PhotoEvent is for event organizers: digital invitations and an album where guests add photos and videos with a QR code, nothing to install. 1 event costs $35, 5 events $125 and 15 events $300, with no monthly fee: https://photoevent.leimbekwebstudio.com/"
+      },
+      "w": 4
+    },
+    {
+      "id": "multipad",
+      "menu": false,
+      "label": {
+        "es": "Multipad",
+        "en": "Multipad"
+      },
+      "kw": {
+        "es": [
+          "multipad",
+          "editor de codigo",
+          "modo aula"
+        ],
+        "en": [
+          "multipad",
+          "code editor"
+        ]
+      },
+      "a": {
+        "es": "Multipad es nuestro editor de código gratis, sin crear cuenta, para computadora, tablet y celular. También tiene un modo aula para docentes: https://multipad.leimbekwebstudio.com/",
+        "en": "Multipad is our free code editor, no account needed, for computer, tablet and phone. It also has a classroom mode for teachers: https://multipad.leimbekwebstudio.com/"
+      },
+      "w": 5
+    },
+    {
+      "id": "devportal",
+      "menu": false,
+      "label": {
+        "es": "DevPortal",
+        "en": "DevPortal"
+      },
+      "kw": {
+        "es": [
+          "devportal",
+          "aprender a programar",
+          "curso de html",
+          "curso de programacion",
+          "curso de desarrollo"
+        ],
+        "en": [
+          "devportal",
+          "learn to code",
+          "html course",
+          "coding course",
+          "web development course"
+        ]
+      },
+      "a": {
+        "es": "DevPortal trae cursos de HTML, CSS y JavaScript en español e inglés, con lecciones interactivas, examen y certificado en PDF. Cuesta $15: https://shop.leimbekwebstudio.com/p/devportal",
+        "en": "DevPortal has HTML, CSS and JavaScript courses in English and Spanish, with interactive lessons, an exam and a PDF certificate. It costs $15: https://shop.leimbekwebstudio.com/p/devportal"
+      },
+      "w": 5
+    },
+    {
+      "id": "reembolso",
+      "menu": false,
+      "label": {
+        "es": "Reembolsos de la tienda",
+        "en": "Shop refunds"
+      },
+      "kw": {
+        "es": [
+          "reembolso",
+          "devolucion",
+          "devolver el dinero"
+        ],
+        "en": [
+          "refund",
+          "money back"
+        ]
+      },
+      "a": {
+        "es": "En Leimbek Shop hay reembolso si el archivo no funciona o no es lo que describe la ficha. Escribe a leimbekwebstudio@gmail.com dentro de los 5 días de la compra. PhotoEvent y Passport to English tienen sus propias reglas, en sus sitios.",
+        "en": "Leimbek Shop refunds you if the file does not work or is not what the product page describes. Write to leimbekwebstudio@gmail.com within 5 days of your purchase. PhotoEvent and Passport to English have their own rules, on their sites."
+      },
+      "w": 3
+    },
+    {
+      "id": "descarga",
+      "menu": false,
+      "label": {
+        "es": "Mi descarga o mi compra",
+        "en": "My download or purchase"
+      },
+      "kw": {
+        "es": [
+          "descarga",
+          "enlace vencido",
+          "no me llego",
+          "mi compra",
+          "mi pedido"
+        ],
+        "en": [
+          "download",
+          "expired link",
+          "my purchase",
+          "my order",
+          "did not receive"
+        ]
+      },
+      "a": {
+        "es": "Los enlaces de Leimbek Shop aparecen al pagar y llegan por correo. Cada uno dura 7 días y 5 descargas. Si lo perdiste o venció, pide uno nuevo aquí: https://shop.leimbekwebstudio.com/es/help",
+        "en": "Leimbek Shop links appear after you pay and arrive by email. Each one lasts 7 days and 5 downloads. If you lost it or it expired, request a new one here: https://shop.leimbekwebstudio.com/help"
+      },
+      "w": 2
+    },
+    {
+      "id": "productos",
+      "menu": false,
+      "label": {
+        "es": "Productos y tienda",
+        "en": "Products and shop"
+      },
+      "kw": {
+        "es": [
+          "leimbek shop",
+          "productos",
+          "plantilla",
+          "ebook",
+          "prompt",
+          "infografia"
+        ],
+        "en": [
+          "leimbek shop",
+          "products",
+          "template",
+          "ebook",
+          "prompt",
+          "infographic"
+        ]
+      },
+      "a": {
+        "es": "En Leimbek Shop hay cursos, plantillas web bilingües desde $9, herramientas e infografías desde $1. Pagas una vez y descargas al momento: https://shop.leimbekwebstudio.com/es/",
+        "en": "Leimbek Shop has courses, bilingual website templates from $9, tools, and infographics from $1. You pay once and download right away: https://shop.leimbekwebstudio.com/"
+      }
+    },
+    {
+      "id": "equipo",
+      "menu": false,
+      "label": {
+        "es": "¿Quiénes son?",
+        "en": "Who are you?"
+      },
+      "kw": {
+        "es": [
+          "quien eres",
+          "quienes son",
+          "quien es",
+          "equipo",
+          "fundador",
+          "de experiencia",
+          "experiencia",
+          "nosotros"
+        ],
+        "en": [
+          "who are you",
+          "who is",
+          "team",
+          "founder",
+          "experience",
+          "about you"
+        ]
+      },
+      "a": {
+        "es": "Somos Gustavo Leimbek, fundador y desarrollador web, y Jesse Leimbek, cofundador, con licenciatura en diseño gráfico. Hablas directo con quienes hacen tu sitio, sin intermediarios. Conócenos: https://leimbekwebstudio.com/es/nosotros/",
+        "en": "We are Gustavo Leimbek, founder and web developer, and Jesse Leimbek, co-founder with a degree in graphic design. You talk directly to the people who build your site, with no middlemen. Meet us: https://leimbekwebstudio.com/about/"
+      },
+      "w": 1.5
+    },
+    {
+      "id": "medida",
+      "menu": false,
+      "label": {
+        "es": "Herramienta a la medida",
+        "en": "Custom tool"
+      },
+      "kw": {
+        "es": [
+          "a la medida",
+          "una idea",
+          "sistema para"
+        ],
+        "en": [
+          "custom tool",
+          "an idea",
+          "custom software"
+        ]
+      },
+      "a": {
+        "es": "Si tu negocio necesita una herramienta que todavía no existe, cuéntanos tu idea. Varios de nuestros productos empezaron así.",
+        "en": "If your business needs a tool that does not exist yet, tell us your idea. Several of our products started that way."
+      }
+    },
+    {
+      "id": "contacto",
+      "menu": false,
+      "label": {
+        "es": "Contacto",
+        "en": "Contact"
+      },
+      "kw": {
+        "es": [
+          "contacto",
+          "telefono",
+          "su correo",
+          "su email"
+        ],
+        "en": [
+          "contact",
+          "phone number",
+          "your email"
+        ]
+      },
+      "a": {
+        "es": "Escríbenos por WhatsApp o llama al +1 (725) 600-1802, o manda un correo a contact@leimbekwebstudio.com. Respondemos en un máximo de 24 horas.",
+        "en": "Message us on WhatsApp or call +1 (725) 600-1802, or write to contact@leimbekwebstudio.com. We reply within 24 hours."
+      }
+    },
+    {
+      "id": "servicios",
+      "menu": false,
+      "label": {
+        "es": "Servicios",
+        "en": "Services"
+      },
+      "kw": {
+        "es": [
+          "servicios",
+          "que ofrecen",
+          "que hacen",
+          "que venden"
+        ],
+        "en": [
+          "services",
+          "what do you do",
+          "what do you offer",
+          "what do you sell"
+        ]
+      },
+      "a": {
+        "es": "Hacemos sitios web para negocios, sistemas de citas, tiendas en línea y herramientas para educación, y damos soporte a sitios que ya existen. ¿Cuál te interesa?",
+        "en": "We build business websites, booking systems, online stores and tools for education, and we support existing sites. Which one interests you?"
+      }
+    }
+  ]
+}
